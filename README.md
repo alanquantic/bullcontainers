@@ -4,11 +4,21 @@ Static mirror and migration workspace for `bullcontainers.com`, prepared for dep
 
 ## What is included
 
-- Static mirrored site source in `site/bullcontainers.com`
+- Production-oriented static site source in `site/bullcontainers.com`
 - Regenerable mirroring script in `scripts/mirror.mjs`
 - Production build copier in `scripts/build.mjs`
 - Typographic and UX overrides in `site/bullcontainers.com/static`
 - Audit notes in `docs/site-audit.md`
+
+## Primary routes
+
+- `/`
+- `/about/`
+- `/solutions/`
+- `/insights/`
+- `/contact/`
+
+Legacy `index.php/*` routes from the WordPress version are redirected where appropriate, and demo pages were removed from the main experience.
 
 ## Local commands
 
@@ -29,6 +39,6 @@ The configuration is already defined in `vercel.json`.
 
 ## Notes
 
-- The current result is a faithful static migration of the public site, including its current public routes.
+- The current result preserves the brand, imagery, and useful editorial content from the old site while replacing the main UX with a cleaner static experience.
 - The contact form UI is preserved, but backend delivery should be connected to a secure service such as Resend, Formspree, or a serverless endpoint.
-- Some internal pages still reflect demo content from the original WordPress theme because they are present in the live public site and were intentionally mirrored as-is.
+- Legacy blog post URLs under `index.php/2023/07/21/*` remain available.

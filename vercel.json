@@ -1,4 +1,86 @@
 {
   "buildCommand": "npm run build",
-  "outputDirectory": "dist"
+  "outputDirectory": "dist",
+  "redirects": [
+    {
+      "source": "/index.php/about/:rest*",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php/contact/:rest*",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php/services/:rest*",
+      "destination": "/solutions/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php/projects/:rest*",
+      "destination": "/solutions/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php/news/:rest*",
+      "destination": "/insights/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php/category/insights/:rest*",
+      "destination": "/insights/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php/2023/07",
+      "destination": "/insights/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php/2023/07/",
+      "destination": "/insights/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php/sample-page/:rest*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php/home/:rest*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php/home-03/:rest*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php/home-04/:rest*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php/home-05/:rest*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php/home-06/:rest*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php/home-07/:rest*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php/portfolio/:rest*",
+      "destination": "/solutions/",
+      "permanent": true
+    }
+  ]
 }

@@ -1,1557 +1,377 @@
-<!DOCTYPE html><html lang="en-US" class="no-featured-area is-header-small is-body-full-width is-single-post-title-default is-post-title-align-center is-post-media-fixed is-blog-text-align-left is-meta-with-icons is-header-light is-header-full-width is-header-parallax-no is-menu-sticky is-menu-fixed-width is-menu-align-right is-menu-light is-submenu-light is-submenu-align-left is-menu-none-uppercase is-featured-area-fixed is-slider-buttons-center-margin is-slider-buttons-rounded is-slider-buttons-dark is-slider-title-default is-slider-parallax is-slider-title-none-uppercase is-slider-more-link-show is-slider-more-link-button-style is-slider-text-align-center is-slider-v-align-center is-slider-h-align-center is-link-box-title-default is-link-box-title-transform-none is-link-box-text-align-center is-link-box-v-align-center is-link-box-parallax is-intro-align-center is-intro-text-dark is-intro-parallax-no is-more-link-border-bottom-light is-about-author-minimal is-related-posts-parallax is-related-posts-overflow is-share-links-boxed is-tagcloud-minimal is-nav-single-rounded is-nav-single-no-animated is-comments-minimal is-comments-image-rounded is-comment-form-boxed is-comment-form-border is-sidebar-right is-sidebar-sticky is-sidebar-align-left is-widget-title-align-left is-widget-bottomline is-trending-posts-default is-footer-subscribe-light is-footer-widgets-align-left is-footer-full-width is-meta-uppercase is-top-bar-uppercase is-sub-menu-ani-fade-in-left is-menu-hover-badge is-copyright-uppercase is-header-sticky-shadow-soft-shorter is-header-border-fixed is-header-float is-header-transparent" data-title-ratio="0.5" data-link-box-title-ratio="0.5" data-generic-button-style="" data-header-bg-shape=""><head>
-	<meta charset="UTF-8">
-					<meta name="viewport" content="width=device-width, initial-scale=1">
-				<link rel="profile" href="https://gmpg.org/xfn/11">
-	<title>Bull Containers</title>
-<meta name="robots" content="max-image-preview:large">
-
-<link rel="dns-prefetch" href="//fonts.googleapis.com">
-
-
-
-
-<style id="wp-img-auto-sizes-contain-inline-css" type="text/css">
-img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
-/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
-</style>
-<style id="wp-emoji-styles-inline-css" type="text/css">
-
-	img.wp-smiley, img.emoji {
-		display: inline !important;
-		border: none !important;
-		box-shadow: none !important;
-		height: 1em !important;
-		width: 1em !important;
-		margin: 0 0.07em !important;
-		vertical-align: -0.1em !important;
-		background: none !important;
-		padding: 0 !important;
-	}
-/*# sourceURL=wp-emoji-styles-inline-css */
-</style>
-<style id="classic-theme-styles-inline-css" type="text/css">
-/*! This file is auto-generated */
-.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
-/*# sourceURL=/wp-includes/css/classic-themes.min.css */
-</style>
-<style id="global-styles-inline-css" type="text/css">
-:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
-:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
-:where(.wp-block-term-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-term-template.is-layout-grid){gap: 1.25em;}
-:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
-:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
-/*# sourceURL=global-styles-inline-css */
-</style>
-<link rel="stylesheet" id="fontello-css" href="wp-content/plugins/pixelwars-core/themes/global/css/fonts/fontello/css/fontello.css" type="text/css" media="all">
-<link rel="stylesheet" id="pixelwars-core-shortcodes-css" href="wp-content/plugins/pixelwars-core/themes/global/css/shortcodes.css" type="text/css" media="all">
-<link rel="stylesheet" id="qi-addons-for-elementor-grid-style-css" href="wp-content/plugins/qi-addons-for-elementor/assets/css/grid.min_ver%3D1.9.6.css" type="text/css" media="all">
-<link rel="stylesheet" id="qi-addons-for-elementor-helper-parts-style-css" href="wp-content/plugins/qi-addons-for-elementor/assets/css/helper-parts.min_ver%3D1.9.6.css" type="text/css" media="all">
-<link rel="stylesheet" id="qi-addons-for-elementor-style-css" href="wp-content/plugins/qi-addons-for-elementor/assets/css/main.min_ver%3D1.9.6.css" type="text/css" media="all">
-<link rel="stylesheet" id="archy-parent-style-css" href="wp-content/themes/archy-wp/style_ver%3D6.9.4.css" type="text/css" media="all">
-<link rel="stylesheet" id="archy-font-arkipelago-css" href="wp-content/themes/archy-wp/css/fonts/arkipelago/stylesheet_ver%3D6.9.4.css" type="text/css" media="all">
-<link rel="stylesheet" id="archy-font-texgyreadventor-css" href="wp-content/themes/archy-wp/css/fonts/texgyreadventor/stylesheet_ver%3D6.9.4.css" type="text/css" media="all">
-<link rel="stylesheet" id="archy-font-now-css" href="wp-content/themes/archy-wp/css/fonts/now/stylesheet_ver%3D6.9.4.css" type="text/css" media="all">
-<link rel="stylesheet" id="archy-fonts-css" href="../fonts.googleapis.com/css/family%3DUrbanist%253A10" type="text/css" media="all">
-<link rel="stylesheet" id="normalize-css" href="wp-content/themes/archy-wp/css/normalize_ver%3D6.9.4.css" type="text/css" media="all">
-<link rel="stylesheet" id="bootstrap-css" href="wp-content/themes/archy-wp/css/bootstrap_ver%3D6.9.4.css" type="text/css" media="all">
-<link rel="stylesheet" id="fluidbox-css" href="wp-content/themes/archy-wp/js/fluidbox/fluidbox_ver%3D6.9.4.css" type="text/css" media="all">
-<link rel="stylesheet" id="magnific-popup-css" href="wp-content/themes/archy-wp/js/jquery.magnific-popup/magnific-popup_ver%3D6.9.4.css" type="text/css" media="all">
-<link rel="stylesheet" id="owl-carousel-css" href="wp-content/themes/archy-wp/js/owl-carousel/owl.carousel_ver%3D6.9.4.css" type="text/css" media="all">
-<link rel="stylesheet" id="archy-main-css" href="wp-content/themes/archy-wp/css/main_ver%3D6.9.4.css" type="text/css" media="all">
-<link rel="stylesheet" id="archy-768-css" href="wp-content/themes/archy-wp/css/768_ver%3D6.9.4.css" type="text/css" media="all">
-<link rel="stylesheet" id="archy-992-css" href="wp-content/themes/archy-wp/css/992_ver%3D6.9.4.css" type="text/css" media="all">
-<link rel="stylesheet" id="archy-style-css" href="wp-content/themes/archy-child/style_ver%3D6.9.4.css" type="text/css" media="all">
-<style id="archy-style-inline-css" type="text/css">
-.site-title { font-family: 'Arkipelago', sans-serif; }
-
-.nav-menu, .entry-meta, .owl-nav, label, .page-links, .navigation, .entry-title i, .site-info, .filters { font-family: 'Urbanist'; }
-
-.widget-title { font-family: 'TeXGyreAdventor', sans-serif; }
-
-h1, .entry-title, .footer-subscribe h3, .widget_categories ul li, .widget_recent_entries ul li a, .widget_pages ul li, .widget_nav_menu ul li, .widget_archive ul li, .widget_most_recommended_posts ul li a, .widget_calendar table caption, .tptn_title, .nav-single a, .widget_recent_comments ul li, .widget_product_categories ul li, .widget_meta ul li, .widget_rss ul a.rsswidget { font-family: 'Urbanist'; }
-
-h2, h3, h4, h5, h6, blockquote, .tab-titles { font-family: 'Urbanist'; }
-
-.slider-box .entry-title { font-family: 'Now', sans-serif; }
-
-body { font-family: 'Jost'; }
-
-.link-box .entry-title { font-family: 'Now', sans-serif; }
-
-.button, button, html .elementor-button, html .ekit-wid-con .elementskit-btn, html .ekit-wid-con .ekit_creative_button, .more-link { font-family: 'Jost'; }
-
-.top-bar { font-family: 'Jost'; }
-
-@media screen and (min-width: 992px) { .site-header .site-title { font-size: 36px; } }
-
-@media screen and (min-width: 992px) { h1 { font-size: 94px; } }
-
-@media screen and (min-width: 992px) { html { font-size: 17px; } }
-
-@media screen and (max-width: 991px) { html { font-size: 16px; } }
-
-@media screen and (min-width: 992px) { .nav-menu > ul { font-size: 17px; } }
-
-@media screen and (min-width: 992px) { .blog-stream .entry-content { font-size: 16px; } }
-
-@media screen and (min-width: 992px) { .blog-stream.blog-small .entry-content { font-size: 15px; } }
-
-.widget-title { font-size: 13px; }
-
-@media screen and (min-width: 992px) { .nav-menu ul ul { font-size: 14px; } }
-
-.top-bar { font-size: 12px; }
-
-.site-footer .site-info { font-size: 13px; }
-
-.site-title { font-weight: 900; }
-
-h1, .entry-title, .footer-subscribe h3 { font-weight: 600; }
-
-h2, h3, h4, h5, h6, blockquote, .comment-meta .fn { font-weight: 400; }
-
-.slider-box .entry-title { font-weight: 700; }
-
-.widget-title { font-weight: 700; }
-
-@media screen and (min-width: 992px) { .nav-menu > ul { font-weight: 600; } }
-
-@media screen and (min-width: 992px) { .nav-menu ul ul { font-weight: 600; } }
-
-.link-box .entry-title { font-weight: 700; }
-
-.top-bar { font-weight: 500; }
-
-.site-footer .site-info { font-weight: 700; }
-
-.entry-meta { font-weight: 700; }
-
-@media screen and (min-width: 992px) { .nav-menu > ul { letter-spacing: 0px; } }
-
-@media screen and (min-width: 992px) { .nav-menu ul ul { letter-spacing: 0px; } }
-
-.widget-title { letter-spacing: 3px; }
-
-.site-footer .site-info { letter-spacing: 5px; }
-
-@media screen and (min-width: 992px) { html { line-height: 1.7; } }
-
-.header-wrap:after { bottom: -1px; }
-
-@media screen and (min-width: 992px) { .site-title img { max-height: 102px; } }
-
-@media screen and (max-width: 991px) { .site-title img { max-height: 102px; } }
-
-.top-bar { line-height: 36px; }
-
-.layout-medium, .is-header-row .header-wrap-inner, .is-header-small .header-wrap-inner, .is-menu-bar.is-menu-fixed-bg .menu-wrap, .is-header-fixed-width .header-wrap, .is-header-fixed-width.is-menu-bar .site-navigation, .is-header-float-box:not(.is-header-float-box-menu) .site-header:not(.clone) .header-wrap, .is-header-float-box.is-menu-bar .site-header:not(.clone) .site-navigation:not(.clone), .is-body-boxed .site, .is-body-boxed .header-wrap, .is-body-boxed.is-menu-bar .site-navigation, .is-body-boxed:not(.is-menu-bar) .site-header, .is-middle-boxed .site-main, .intro-content, .is-footer-boxed .site-footer, .is-content-boxed .site-main .layout-fixed, .top-bar .top-bar-wrap, .is-top-bar-fixed .top-bar, .is-top-bar-fixed-bg .top-bar, .is-menu-bottom.is-menu-bottom-overflow .site-header:not(.clone) .site-navigation:not(.clone) .menu-wrap, .site-branding-wrap, .is-header-border-fixed .header-wrap:after, .is-header-border-fixed .menu-wrap:after, html .tutor-container, html .lp-content-area, html .learn-press-breadcrumb { max-width: 1180px; margin-left: auto; margin-right: auto; }
-
-.layout-fixed, .blog-list, .blog-regular, .is-content-boxed .single .site-content, .is-content-boxed .page .site-content { max-width: 800px; }
-
-a { color: #d84156; }
-
-a:hover { color: #c60035; }
-
-.header-wrap:after { opacity: 0.08; }
-
-@media screen and (min-width: 992px) { .nav-menu > ul > li.current-menu-item > a { color: #ffffff !important; } }
-
-@media screen and (min-width: 992px) { .nav-menu li.current-menu-item > a .link-text:before { background-color: #0a0101 !important; border-color: #0a0101 !important; } }
-
-@media screen and (min-width: 992px) { html .nav-menu > ul > li > a:hover, .nav-menu > ul > li.has-submenu:hover > a { color: #0a0a0a; } }
-
-@media screen and (min-width: 992px) { html.loaded .nav-menu ul li a .link-text:before, .nav-menu li.has-submenu:hover > a .link-text:before { background-color: #fcf1e5; border-color: #fcf1e5; } }
-
-h1, h2, h3, h4, h5, h6, blockquote, .tab-titles { color: #0a0a0a; }
-
-body { color: #756b66; }
-
-body { background: #ffffff; }
-
-.site .footer-subscribe { background: #ebe6da; }
-
-.site-footer .site-info { color: #353535; }
-
-.top-bar, .top-bar select option { background-color: #495149; }
-
-.header-wrap:after { color: #222222; }
-
-.is-menu-bar .menu-wrap:after { color: #222222; }
-/*# sourceURL=archy-style-inline-css */
-</style>
-<link rel="stylesheet" id="swiper-css" href="wp-content/plugins/qi-addons-for-elementor/assets/plugins/swiper/8.4.5/swiper.min_ver%3D8.4.5.css" type="text/css" media="all">
-<link rel="stylesheet" id="elementor-icons-css" href="wp-content/plugins/elementor/assets/lib/eicons/css/elementor-icons.min_ver%3D5.48.0.css" type="text/css" media="all">
-<link rel="stylesheet" id="elementor-frontend-css" href="wp-content/plugins/elementor/assets/css/frontend.min_ver%3D4.0.2.css" type="text/css" media="all">
-<link rel="stylesheet" id="elementor-post-9-css" href="wp-content/uploads/elementor/css/post-9_ver%3D1776375459.css" type="text/css" media="all">
-<link rel="stylesheet" id="e-animation-fadeIn-css" href="wp-content/plugins/elementor/assets/lib/animations/styles/fadeIn.min_ver%3D4.0.2.css" type="text/css" media="all">
-<link rel="stylesheet" id="ps-general-css" href="wp-content/plugins/bdthemes-prime-slider-lite/assets/css/ps-general_ver%3D4.1.13.css" type="text/css" media="all">
-<link rel="stylesheet" id="e-animation-fadeInUp-css" href="wp-content/plugins/elementor/assets/lib/animations/styles/fadeInUp.min_ver%3D4.0.2.css" type="text/css" media="all">
-<link rel="stylesheet" id="widget-heading-css" href="wp-content/plugins/elementor/assets/css/widget-heading.min_ver%3D4.0.2.css" type="text/css" media="all">
-<link rel="stylesheet" id="widget-icon-list-css" href="wp-content/plugins/elementor/assets/css/widget-icon-list.min_ver%3D4.0.2.css" type="text/css" media="all">
-<link rel="stylesheet" id="elementor-icons-shared-0-css" href="wp-content/plugins/elementor/assets/lib/font-awesome/css/fontawesome.min_ver%3D5.15.3.css" type="text/css" media="all">
-<link rel="stylesheet" id="elementor-icons-fa-brands-css" href="wp-content/plugins/elementor/assets/lib/font-awesome/css/brands.min_ver%3D5.15.3.css" type="text/css" media="all">
-<link rel="stylesheet" id="elementor-icons-fa-solid-css" href="wp-content/plugins/elementor/assets/lib/font-awesome/css/solid.min_ver%3D5.15.3.css" type="text/css" media="all">
-<link rel="stylesheet" id="elementor-icons-fa-regular-css" href="wp-content/plugins/elementor/assets/lib/font-awesome/css/regular.min_ver%3D5.15.3.css" type="text/css" media="all">
-<link rel="stylesheet" id="e-animation-fadeInLeft-css" href="wp-content/plugins/elementor/assets/lib/animations/styles/fadeInLeft.min_ver%3D4.0.2.css" type="text/css" media="all">
-<link rel="stylesheet" id="e-animation-fadeInRight-css" href="wp-content/plugins/elementor/assets/lib/animations/styles/fadeInRight.min_ver%3D4.0.2.css" type="text/css" media="all">
-<link rel="stylesheet" id="widget-spacer-css" href="wp-content/plugins/elementor/assets/css/widget-spacer.min_ver%3D4.0.2.css" type="text/css" media="all">
-<link rel="stylesheet" id="widget-image-css" href="wp-content/plugins/elementor/assets/css/widget-image.min_ver%3D4.0.2.css" type="text/css" media="all">
-<link rel="stylesheet" id="mediaelement-css" href="wp-includes/js/mediaelement/mediaelementplayer-legacy.min_ver%3D4.2.17.css" type="text/css" media="all">
-<link rel="stylesheet" id="wp-mediaelement-css" href="wp-includes/js/mediaelement/wp-mediaelement.min_ver%3D6.9.4.css" type="text/css" media="all">
-<link rel="stylesheet" id="elementor-post-2720-css" href="wp-content/uploads/elementor/css/post-2720_ver%3D1776375459.css" type="text/css" media="all">
-<link rel="stylesheet" id="bdt-uikit-css" href="wp-content/plugins/bdthemes-prime-slider-lite/assets/css/bdt-uikit_ver%3D3.21.7.css" type="text/css" media="all">
-<link rel="stylesheet" id="prime-slider-site-css" href="wp-content/plugins/bdthemes-prime-slider-lite/assets/css/prime-slider-site_ver%3D4.1.13.css" type="text/css" media="all">
-<link rel="stylesheet" id="elementor-gf-local-roboto-css" href="wp-content/uploads/elementor/google-fonts/css/roboto_ver%3D1743643845.css" type="text/css" media="all">
-<link rel="stylesheet" id="elementor-gf-local-robotoslab-css" href="wp-content/uploads/elementor/google-fonts/css/robotoslab_ver%3D1743643847.css" type="text/css" media="all">
-<link rel="stylesheet" id="elementor-gf-local-bebasneue-css" href="wp-content/uploads/elementor/google-fonts/css/bebasneue_ver%3D1743643847.css" type="text/css" media="all">
-<script type="text/javascript" src="wp-includes/js/jquery/jquery.min_ver%3D3.7.1.js" id="jquery-core-js"></script>
-<script type="text/javascript" src="wp-includes/js/jquery/jquery-migrate.min_ver%3D3.4.1.js" id="jquery-migrate-js"></script>
-
-<!-- Google tag (gtag.js) snippet added by Site Kit -->
-<!-- Google Analytics snippet added by Site Kit -->
-
-
-<script type="text/javascript" src="wp-content/plugins/bdthemes-prime-slider-lite/assets/js/bdt-uikit.min_ver%3D3.21.7.js" id="bdt-uikit-js"></script>
-
-
-<link rel="canonical" href="/">
-<link rel="shortlink" href="/">
-
-			<style>
-				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload),
-				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload) * {
-					background-image: none !important;
-				}
-				@media screen and (max-height: 1024px) {
-					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload),
-					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload) * {
-						background-image: none !important;
-					}
-				}
-				@media screen and (max-height: 640px) {
-					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload),
-					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload) * {
-						background-image: none !important;
-					}
-				}
-			</style>
-			<link rel="icon" href="wp-content/uploads/2024/08/cropped-BULL-CONTAINERS_Mesa-de-trabajo-1-copia-2-e1723484421362-32x32.png" sizes="32x32">
-<link rel="icon" href="wp-content/uploads/2024/08/cropped-BULL-CONTAINERS_Mesa-de-trabajo-1-copia-2-e1723484421362-192x192.png" sizes="192x192">
-<link rel="apple-touch-icon" href="wp-content/uploads/2024/08/cropped-BULL-CONTAINERS_Mesa-de-trabajo-1-copia-2-e1723484421362-180x180.png">
-<meta name="msapplication-TileImage" content="/wp-content/uploads/2024/08/cropped-BULL-CONTAINERS_Mesa-de-trabajo-1-copia-2-e1723484421362-270x270.png">
-		<style type="text/css" id="wp-custom-css">
-			.site-header.clone.is-visible .header-wrap {
-	 height: 100px !important;
-}		</style>
-		
-<link rel="stylesheet" href="/static/overrides.css">
-</head>
-
-<body class="home wp-singular page-template page-template-elementor_header_footer page page-id-2720 wp-theme-archy-wp wp-child-theme-archy-child qodef-qi--no-touch qi-addons-for-elementor-1.9.6 elementor-default elementor-template-full-width elementor-kit-9 elementor-page elementor-page-2720">
-	    <div id="page" class="hfeed site">
-		        <header id="masthead" class="site-header" role="banner">
-						<div class="header-wrap" data-parallax-video="">
-				<div class="header-wrap-inner">
-					<div class="site-branding">
-						<div class="site-branding-wrap">
-							<div class="site-branding-left">
-															</div> <!-- .site-branding-left -->
-							
-							<div class="site-branding-center">
-																			<h1 class="site-title">
-												<a href="/" rel="home">
-													<span class="screen-reader-text">Bull Containers</span>
-													
-																													<img alt="Bull Containers" src="wp-content/uploads/2024/08/BULL-CONTAINERS_Mesa-de-trabajo-1-copia-2-e1723484421362-521x500.png">
-																															<img class="logo-negative" alt="Bull Containers" src="wp-content/uploads/2024/08/BULL-CONTAINERS_Mesa-de-trabajo-1-copia-2-e1723484421362-521x500.png">
-																											</a>
-											</h1> <!-- .site-title -->
-																		<p class="site-description">
-																	</p> <!-- .site-description -->
-							</div> <!-- .site-branding-center -->
-							<div class="site-branding-right">
-															</div> <!-- .site-branding-right -->
-						</div> <!-- .site-branding-wrap -->
-					</div> <!-- .site-branding -->
-					
-					<nav id="site-navigation" class="main-navigation site-navigation" role="navigation">
-						<div class="menu-wrap">
-							<div class="layout-medium">
-								<a class="menu-toggle">
-									<span class="lines"></span>
-								</a> <!-- .menu-toggle -->
-																			<a class="search-toggle toggle-link"></a>
-											
-											<div class="search-container">
-												<div class="search-box">
-													<form class="search-form" method="get" action="/">
-														<label>
-															<span>
-																Search for															</span>
-															<input type="search" id="search-field" name="s" placeholder="type and hit enter">
-														</label>
-														<input type="submit" class="search-submit" value="Search">
-													</form> <!-- .search-form -->
-												</div> <!-- .search-box -->
-											</div> <!-- .search-container -->
-																	</div> <!-- .layout-medium -->
-						</div> <!-- .menu-wrap -->
-					</nav> <!-- #site-navigation .main-navigation .site-navigation -->
-				</div> <!-- .header-wrap-inner -->
-			</div> <!-- .header-wrap -->
-        </header> <!-- #masthead .site-header -->		<div data-elementor-type="wp-page" data-elementor-id="2720" class="elementor elementor-2720" data-elementor-post-type="page">
-						<section class="elementor-section elementor-top-section elementor-element elementor-element-65c5d5a2 elementor-section-full_width elementor-section-height-min-height elementor-section-items-top elementor-section-content-top elementor-section-stretched elementor-section-height-default" data-id="65c5d5a2" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;stretch_section&quot;:&quot;section-stretched&quot;}">
-							<div class="elementor-background-overlay"></div>
-							<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-7ce4f524" data-id="7ce4f524" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-6bec01da animated-slow elementor-widget-tablet__width-initial full elementor-invisible elementor-widget elementor-widget-prime-slider-general" data-id="6bec01da" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;fadeIn&quot;}" data-widget_type="prime-slider-general.default">
-				<div class="elementor-widget-container">
-							<div class="bdt-prime-slider">
-			<div class="bdt-prime-slider-skin-general">
-				<div class="bdt-position-relative bdt-visible-toggle" bdt-slideshow="{&quot;animation&quot;:&quot;fade&quot;,&quot;ratio&quot;:&quot;32:17&quot;,&quot;min-height&quot;:&quot;630&quot;,&quot;autoplay&quot;:true,&quot;autoplay-interval&quot;:7000,&quot;pause-on-hover&quot;:false,&quot;draggable&quot;:true,&quot;velocity&quot;:1,&quot;finite&quot;:false}" data-settings="{&quot;id&quot;:&quot;#bdt-6bec01da&quot;,&quot;animation_status&quot;:&quot;no&quot;}" id="bdt-6bec01da">
-					<ul class="bdt-slideshow-items">
-						
-			<li class="bdt-slideshow-item bdt-flex bdt-flex-middle bdt-flex-center elementor-repeater-item-36a678d">
-									<div class="bdt-position-cover bdt-animation-kenburns bdt-transform-origin-center-left">
-					
-											
-		<div class="bdt-ps-slide-img" style="background-image: url('wp-content/uploads/2023/07/1.jpg')"></div>
-
-							
-										</div>
-				
-									<div class="bdt-overlay-default bdt-position-cover"></div>
-				
-						<div class="bdt-prime-slider-wrapper">
-			<div class="bdt-prime-slider-content">
-				<div class="bdt-prime-slider-desc">
-
-					
-											<div data-reveal="reveal-active" class="bdt-main-title" data-bdt-slideshow-parallax="x: 100,0,-20; opacity: 1,1,0">
-							<h1 class="bdt-title-tag">
-																	Design is our passion, solutions is our art																</h1>
-						</div>
-					
-					
-					<div data-bdt-slideshow-parallax="x: 150,0,-30; opacity: 1,1,0">
-						<div class="bdt-btn-wrapper">
-													</div>
-					</div>
-				</div>
-
-									<div data-reveal="reveal-active" class="bdt-slider-excerpt" data-bdt-slideshow-parallax="y: 50,0,-10; opacity: 1,1,0">
-						<p>Discover the capacity of our company to bring your ideas to life</p>					</div>
-				
-			</div>
-		</div>
-					</li>
-
-		
-			<li class="bdt-slideshow-item bdt-flex bdt-flex-middle bdt-flex-center elementor-repeater-item-dfc9e3b">
-									<div class="bdt-position-cover bdt-animation-kenburns bdt-transform-origin-center-left">
-					
-											
-		<div class="bdt-ps-slide-img" style="background-image: url('wp-content/uploads/2023/07/3.jpg')"></div>
-
-							
-										</div>
-				
-									<div class="bdt-overlay-default bdt-position-cover"></div>
-				
-						<div class="bdt-prime-slider-wrapper">
-			<div class="bdt-prime-slider-content bdt-prime-slider-content">
-				<div class="bdt-prime-slider-desc">
-
-					
-											<div data-reveal="reveal-active" class="bdt-main-title" data-bdt-slideshow-parallax="x: 100,0,-20; opacity: 1,1,0">
-							<h1 class="bdt-title-tag">
-																	Building your vision, creating reality																</h1>
-						</div>
-					
-					
-					<div data-bdt-slideshow-parallax="x: 150,0,-30; opacity: 1,1,0">
-						<div class="bdt-btn-wrapper">
-													</div>
-					</div>
-				</div>
-
-									<div data-reveal="reveal-active" class="bdt-slider-excerpt" data-bdt-slideshow-parallax="y: 50,0,-10; opacity: 1,1,0">
-						<p>Our team can manage the construction process from start to finish, overseeing contractors and ensuring that the project stays on schedule.</p>					</div>
-				
-			</div>
-		</div>
-					</li>
-
-		
-			<li class="bdt-slideshow-item bdt-flex bdt-flex-middle bdt-flex-center elementor-repeater-item-fd40857">
-									<div class="bdt-position-cover bdt-animation-kenburns bdt-transform-origin-center-left">
-					
-											
-		<div class="bdt-ps-slide-img" style="background-image: url('wp-content/uploads/2023/07/2.jpg')"></div>
-
-							
-										</div>
-				
-									<div class="bdt-overlay-default bdt-position-cover"></div>
-				
-						<div class="bdt-prime-slider-wrapper">
-			<div class="bdt-prime-slider-content bdt-prime-slider-content bdt-prime-slider-content">
-				<div class="bdt-prime-slider-desc">
-
-					
-											<div data-reveal="reveal-active" class="bdt-main-title" data-bdt-slideshow-parallax="x: 100,0,-20; opacity: 1,1,0">
-							<h1 class="bdt-title-tag">
-																	Designing spaces, creating experiences																</h1>
-						</div>
-					
-					
-					<div data-bdt-slideshow-parallax="x: 150,0,-30; opacity: 1,1,0">
-						<div class="bdt-btn-wrapper">
-													</div>
-					</div>
-				</div>
-
-									<div data-reveal="reveal-active" class="bdt-slider-excerpt" data-bdt-slideshow-parallax="y: 50,0,-10; opacity: 1,1,0">
-						<p>We specialize in office design, incorporating innovation features into our containers</p>					</div>
-				
-			</div>
-		</div>
-					</li>
-
-		
-					</ul>
-					
-								<div class="reveal-muted">
-				<a class="bdt-position-bottom-right bdt-prime-slider-previous" href="#" bdt-slidenav-previous="" bdt-slideshow-item="previous"></a>
-				<a class="bdt-position-bottom-right bdt-prime-slider-next" href="#" bdt-slidenav-next="" bdt-slideshow-item="next"></a>
-			</div>
-
-		
-							
-					<div>
-				<ul class="bdt-slideshow-nav bdt-dotnav bdt-margin-large bdt-position-bottom-left bdt-text-center reveal-muted">
-				</ul>
-			</div>
-		
-						</div>
-				
-		<div class="bdt-prime-slider-social-icon reveal-muted">
-
-			
-			                <a class="bdt-social-animate" data-bdt-tooltip="title: LinkedIn; pos: right">
-                    <i aria-hidden="true" class="fa-fw fab fa-linkedin"></i>                </a>
-            		</div>
-
-								<div class="bdt-scroll-down-wrapper">
-			<button class="bdt-scroll-down reveal-muted" data-settings="[]" data-selector="#services">
-						<span bdt-scrollspy="cls: bdt-animation-slide-right; repeat: true" class="bdt-scroll-down-content-wrapper">
-			<span class="bdt-scroll-icon">
-
-				<svg version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 64 64" style="enable-background:new 0 0 64 64;" xml:space="preserve">
-					<g>
-						<g>
-							<polygon points="31,0 31,60.586 23.707,53.293 22.293,54.854 31.293,64 32.707,64 41.707,54.854 40.293,53.366 33,60.586 33,0 "></polygon>
-						</g>
-					</g>
-					<g></g>
-					<g></g>
-					<g></g>
-					<g></g>
-					<g></g>
-					<g></g>
-					<g></g>
-					<g></g>
-					<g></g>
-					<g></g>
-					<g></g>
-					<g></g>
-					<g></g>
-					<g></g>
-					<g></g>
-				</svg>
-
-			</span>
-			<span class="bdt-scroll-down-text">Scroll Down</span>
-		</span>
-					</button>
-		</div>
-
-					</div>
-		</div>
-						</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-702c11da elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="702c11da" data-element_type="section" data-e-type="section" id="services">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-1bb8884c" data-id="1bb8884c" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<section class="elementor-section elementor-inner-section elementor-element elementor-element-6bae23b2 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="6bae23b2" data-element_type="section" data-e-type="section">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-2ed63a67" data-id="2ed63a67" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-10c0d0d2 elementor-widget elementor-widget-qi_addons_for_elementor_animated_text" data-id="10c0d0d2" data-element_type="widget" data-e-type="widget" data-widget_type="qi_addons_for_elementor_animated_text.default">
-				<div class="elementor-widget-container">
-					<div class="qodef-shortcode qodef-m qodef-qi-animated-text qodef--animated-by-letter qodef-qi--has-appear qodef--appear-from-right">
-		<h1 class="qodef-m-title">
-		<span class="qodef-e-word-holder">We</span> <span class="qodef-e-word-holder">specialize</span> <span class="qodef-e-word-holder">in</span> <span class="qodef-e-word-holder">containers.</span>	</h1>
-</div>
-				</div>
-				</div>
-				<div class="elementor-element elementor-element-3265e974 animated-slow elementor-invisible elementor-widget elementor-widget-heading" data-id="3265e974" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;fadeInUp&quot;}" data-widget_type="heading.default">
-				<div class="elementor-widget-container">
-					<h2 class="elementor-heading-title elementor-size-default">At Bull Containers, our mission is to provide unique and customized space solutions that meet our clients' changing needs, while maintaining our commitment to sustainability and innovative design.</h2>				</div>
-				</div>
-					</div>
-		</div>
-				<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-261d2ce1" data-id="261d2ce1" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-e5e38ab elementor-align-center elementor-widget elementor-widget-button" data-id="e5e38ab" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
-				<div class="elementor-widget-container">
-									<div class="elementor-button-wrapper">
-					<a class="elementor-button elementor-button-link elementor-size-md" href="#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjczMzAiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D">
-						<span class="elementor-button-content-wrapper">
-									<span class="elementor-button-text">Ask for a quatation</span>
-					</span>
-					</a>
-				</div>
-								</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-inner-section elementor-element elementor-element-697bddf3 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="697bddf3" data-element_type="section" data-e-type="section">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-33 elementor-inner-column elementor-element elementor-element-786cf211" data-id="786cf211" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-19132e9d animated-slow elementor-mobile-align-start elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-invisible elementor-widget elementor-widget-icon-list" data-id="19132e9d" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;fadeInUp&quot;,&quot;_animation_delay&quot;:&quot;100&quot;}" data-widget_type="icon-list.default">
-				<div class="elementor-widget-container">
-							<ul class="elementor-icon-list-items">
-							<li class="elementor-icon-list-item">
-											<a href="#">
-
-												<span class="elementor-icon-list-icon">
-							<i aria-hidden="true" class="fas fa-plus"></i>						</span>
-										<span class="elementor-icon-list-text">Customizable</span>
-											</a>
-									</li>
-								<li class="elementor-icon-list-item">
-											<a href="#">
-
-												<span class="elementor-icon-list-icon">
-							<i aria-hidden="true" class="fas fa-plus"></i>						</span>
-										<span class="elementor-icon-list-text">Portability</span>
-											</a>
-									</li>
-								<li class="elementor-icon-list-item">
-											<a href="#">
-
-												<span class="elementor-icon-list-icon">
-							<i aria-hidden="true" class="fas fa-plus"></i>						</span>
-										<span class="elementor-icon-list-text">Robust construction</span>
-											</a>
-									</li>
-						</ul>
-						</div>
-				</div>
-					</div>
-		</div>
-				<div class="elementor-column elementor-col-33 elementor-inner-column elementor-element elementor-element-76a98092" data-id="76a98092" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-a0cbcca animated-slow elementor-mobile-align-start elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-invisible elementor-widget elementor-widget-icon-list" data-id="a0cbcca" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;fadeInUp&quot;,&quot;_animation_delay&quot;:&quot;200&quot;}" data-widget_type="icon-list.default">
-				<div class="elementor-widget-container">
-							<ul class="elementor-icon-list-items">
-							<li class="elementor-icon-list-item">
-											<a href="#">
-
-												<span class="elementor-icon-list-icon">
-							<i aria-hidden="true" class="fas fa-plus"></i>						</span>
-										<span class="elementor-icon-list-text">Space-Efficient</span>
-											</a>
-									</li>
-								<li class="elementor-icon-list-item">
-											<a href="#">
-
-												<span class="elementor-icon-list-icon">
-							<i aria-hidden="true" class="fas fa-plus"></i>						</span>
-										<span class="elementor-icon-list-text">Modern Design</span>
-											</a>
-									</li>
-								<li class="elementor-icon-list-item">
-											<a href="#">
-
-												<span class="elementor-icon-list-icon">
-							<i aria-hidden="true" class="fas fa-plus"></i>						</span>
-										<span class="elementor-icon-list-text">Technology Integration</span>
-											</a>
-									</li>
-						</ul>
-						</div>
-				</div>
-					</div>
-		</div>
-				<div class="elementor-column elementor-col-33 elementor-inner-column elementor-element elementor-element-4bc38afb" data-id="4bc38afb" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-13f493f animated-slow elementor-mobile-align-start elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-invisible elementor-widget elementor-widget-icon-list" data-id="13f493f" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;fadeInUp&quot;,&quot;_animation_delay&quot;:&quot;300&quot;}" data-widget_type="icon-list.default">
-				<div class="elementor-widget-container">
-							<ul class="elementor-icon-list-items">
-							<li class="elementor-icon-list-item">
-											<a href="#">
-
-												<span class="elementor-icon-list-icon">
-							<i aria-hidden="true" class="fas fa-plus"></i>						</span>
-										<span class="elementor-icon-list-text">Climate-Controlled</span>
-											</a>
-									</li>
-								<li class="elementor-icon-list-item">
-											<a href="#">
-
-												<span class="elementor-icon-list-icon">
-							<i aria-hidden="true" class="fas fa-plus"></i>						</span>
-										<span class="elementor-icon-list-text">Plug-and-Play</span>
-											</a>
-									</li>
-								<li class="elementor-icon-list-item">
-											<a href="#">
-
-												<span class="elementor-icon-list-icon">
-							<i aria-hidden="true" class="fas fa-plus"></i>						</span>
-										<span class="elementor-icon-list-text">Flexible Pricing</span>
-											</a>
-									</li>
-						</ul>
-						</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-11b6c7c elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="11b6c7c" data-element_type="section" data-e-type="section">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-302df54" data-id="302df54" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-3fe6af24 elementor-widget elementor-widget-qi_addons_for_elementor_counter" data-id="3fe6af24" data-element_type="widget" data-e-type="widget" data-widget_type="qi_addons_for_elementor_counter.default">
-				<div class="elementor-widget-container">
-					<div class="qodef-shortcode qodef-m qodef-qi-counter qodef-layout--simple" data-start-digit="1" data-end-digit="64" data-step-digit="4">
-	<div class="qodef-m-digit-wrapper">
-		<div class="qodef-m-digit"></div>
-	</div>
-		<div class="qodef-m-separator qodef-qi-clear">
-		<div class="qodef-shortcode qodef-m qodef-qi-separator qodef-qi-clear qodef-separator--standard">	<div class="qodef-m-line"></div></div>	</div>
-	<div class="qodef-m-content">
-			<h3 class="qodef-m-title">
-		Clients Around the World	</h3>
-			</div>
-</div>
-				</div>
-				</div>
-					</div>
-		</div>
-				<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-27b75f8" data-id="27b75f8" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-243f7ebc elementor-widget elementor-widget-qi_addons_for_elementor_counter" data-id="243f7ebc" data-element_type="widget" data-e-type="widget" data-widget_type="qi_addons_for_elementor_counter.default">
-				<div class="elementor-widget-container">
-					<div class="qodef-shortcode qodef-m qodef-qi-counter qodef-layout--simple" data-start-digit="1" data-end-digit="124" data-step-digit="4">
-	<div class="qodef-m-digit-wrapper">
-		<div class="qodef-m-digit"></div>
-	</div>
-		<div class="qodef-m-separator qodef-qi-clear">
-		<div class="qodef-shortcode qodef-m qodef-qi-separator qodef-qi-clear qodef-separator--standard">	<div class="qodef-m-line"></div></div>	</div>
-	<div class="qodef-m-content">
-			<h3 class="qodef-m-title">
-		Projects Completed	</h3>
-			</div>
-</div>
-				</div>
-				</div>
-					</div>
-		</div>
-				<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-a041dba" data-id="a041dba" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-18b8e501 elementor-widget elementor-widget-qi_addons_for_elementor_counter" data-id="18b8e501" data-element_type="widget" data-e-type="widget" data-widget_type="qi_addons_for_elementor_counter.default">
-				<div class="elementor-widget-container">
-					<div class="qodef-shortcode qodef-m qodef-qi-counter qodef-layout--simple" data-start-digit="1" data-end-digit="244" data-step-digit="4" data-digit-label="K">
-	<div class="qodef-m-digit-wrapper">
-		<div class="qodef-m-digit"></div>
-	</div>
-		<div class="qodef-m-separator qodef-qi-clear">
-		<div class="qodef-shortcode qodef-m qodef-qi-separator qodef-qi-clear qodef-separator--standard">	<div class="qodef-m-line"></div></div>	</div>
-	<div class="qodef-m-content">
-			<h3 class="qodef-m-title">
-		Square Feet	</h3>
-			</div>
-</div>
-				</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-28200131 elementor-section-full_width elementor-section-height-default elementor-section-height-default" data-id="28200131" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-							<div class="elementor-background-overlay"></div>
-							<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-8973c3f" data-id="8973c3f" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-6e6fab6 elementor-widget elementor-widget-qi_addons_for_elementor_text_marquee" data-id="6e6fab6" data-element_type="widget" data-e-type="widget" data-widget_type="qi_addons_for_elementor_text_marquee.default">
-				<div class="elementor-widget-container">
-					<div class="qodef-shortcode qodef-m qodef-qi-text-marquee qodef-layout--default qodef-text-stroke-effect">
-	<div class="qodef-m-content">
-		<div class="qodef-m-text qodef-text--original">
-							<span class="qodef-m-text-item elementor-repeater-item-8193270">Quality</span>
-											<span class="qodef-m-text-item elementor-repeater-item-22a3254">Interior Design</span>
-											<span class="qodef-m-text-item elementor-repeater-item-f105cca">Modern Structures</span>
-											<span class="qodef-m-text-item elementor-repeater-item-b3fcd12">Thinking outside of the Truck</span>
-									</div>
-		<div class="qodef-m-text qodef-text--copy">
-							<span class="qodef-m-text-item elementor-repeater-item-8193270">Quality</span>
-											<span class="qodef-m-text-item elementor-repeater-item-22a3254">Interior Design</span>
-											<span class="qodef-m-text-item elementor-repeater-item-f105cca">Modern Structures</span>
-											<span class="qodef-m-text-item elementor-repeater-item-b3fcd12">Thinking outside of the Truck</span>
-									</div>
-	</div>
-</div>
-				</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-22ce1e9 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="22ce1e9" data-element_type="section" data-e-type="section">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-cb744aa" data-id="cb744aa" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-1cced3f8 elementor-widget__width-auto animated-slow elementor-invisible elementor-widget elementor-widget-qi_addons_for_elementor_button" data-id="1cced3f8" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;fadeInUp&quot;,&quot;_animation_delay&quot;:&quot;200&quot;}" data-widget_type="qi_addons_for_elementor_button.default">
-				<div class="elementor-widget-container">
-					<a class="qodef-shortcode qodef-m qodef-qi-button qodef-html--link qodef-layout--textual qodef-icon--right qodef-hover--icon-move-horizontal-short qodef-text-underline qodef-underline--left" href="https://themes.pixelwars.org/archy/demo-01/about/" target="_self">
-	<span class="qodef-m-text">About Us</span>
-	</a>
-				</div>
-				</div>
-				<div class="elementor-element elementor-element-f8616f3 elementor-widget elementor-widget-qi_addons_for_elementor_animated_text" data-id="f8616f3" data-element_type="widget" data-e-type="widget" data-widget_type="qi_addons_for_elementor_animated_text.default">
-				<div class="elementor-widget-container">
-					<div class="qodef-shortcode qodef-m qodef-qi-animated-text qodef--animated-by-letter qodef-qi--has-appear qodef--appear-from-right">
-		<h2 class="qodef-m-title">
-		<span class="qodef-e-word-holder">Who</span> <span class="qodef-e-word-holder">we</span> <span class="qodef-e-word-holder">are</span>	</h2>
-</div>
-				</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-d5f040e elementor-section-stretched elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="d5f040e" data-element_type="section" data-e-type="section" data-settings="{&quot;stretch_section&quot;:&quot;section-stretched&quot;}">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-e8efc42" data-id="e8efc42" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-63a82f9d animated-slow elementor-invisible elementor-widget elementor-widget-qi_addons_for_elementor_cards_slider" data-id="63a82f9d" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;fadeInLeft&quot;}" data-widget_type="qi_addons_for_elementor_cards_slider.default">
-				<div class="elementor-widget-container">
-					<div class="qodef-shortcode qodef-m 100 qodef-qi-cards-slider qodef-orientation--one-side qodef-navigation--hover-move qodef-orientation--left" data-orientation="left" data-offset="25">
-	<div class="qodef-e-inner">
-					<div class="qodef-m-card">
-				<div class="qodef-m-bundle-item">
-											<img fetchpriority="high" decoding="async" width="600" height="600" src="wp-content/uploads/2023/07/2-1.jpg" class="attachment-qi_addons_for_elementor_image_size_huge-square size-qi_addons_for_elementor_image_size_huge-square" alt="bull containers" srcset="wp-content/uploads/2023/07/2-1.jpg 600w, wp-content/uploads/2023/07/2-1-300x300.jpg 300w, wp-content/uploads/2023/07/2-1-150x150.jpg 150w, wp-content/uploads/2023/07/2-1-550x550.jpg 550w, wp-content/uploads/2023/07/2-1-500x500.jpg 500w" sizes="(max-width: 600px) 100vw, 600px">									</div>
-			</div>
-					<div class="qodef-m-card">
-				<div class="qodef-m-bundle-item">
-											<img decoding="async" width="600" height="600" src="wp-content/uploads/2023/07/1-1.jpg" class="attachment-qi_addons_for_elementor_image_size_huge-square size-qi_addons_for_elementor_image_size_huge-square" alt="bull containers" srcset="wp-content/uploads/2023/07/1-1.jpg 600w, wp-content/uploads/2023/07/1-1-300x300.jpg 300w, wp-content/uploads/2023/07/1-1-150x150.jpg 150w, wp-content/uploads/2023/07/1-1-550x550.jpg 550w, wp-content/uploads/2023/07/1-1-500x500.jpg 500w" sizes="(max-width: 600px) 100vw, 600px">									</div>
-			</div>
-					<div class="qodef-m-card">
-				<div class="qodef-m-bundle-item">
-											<img decoding="async" width="600" height="600" src="wp-content/uploads/2023/07/3-1.jpg" class="attachment-qi_addons_for_elementor_image_size_huge-square size-qi_addons_for_elementor_image_size_huge-square" alt="bull containers" srcset="wp-content/uploads/2023/07/3-1.jpg 600w, wp-content/uploads/2023/07/3-1-300x300.jpg 300w, wp-content/uploads/2023/07/3-1-150x150.jpg 150w, wp-content/uploads/2023/07/3-1-550x550.jpg 550w, wp-content/uploads/2023/07/3-1-500x500.jpg 500w" sizes="(max-width: 600px) 100vw, 600px">									</div>
-			</div>
-			</div>
-	<div class="qodef-m-fake-card">
-		<img decoding="async" width="600" height="600" src="wp-content/uploads/2023/07/3-1.jpg" class="attachment-qi_addons_for_elementor_image_size_huge-square size-qi_addons_for_elementor_image_size_huge-square" alt="bull containers" srcset="wp-content/uploads/2023/07/3-1.jpg 600w, wp-content/uploads/2023/07/3-1-300x300.jpg 300w, wp-content/uploads/2023/07/3-1-150x150.jpg 150w, wp-content/uploads/2023/07/3-1-550x550.jpg 550w, wp-content/uploads/2023/07/3-1-500x500.jpg 500w" sizes="(max-width: 600px) 100vw, 600px">	</div>
-	<div class="qodef-m-navigation">
-		<div class="qodef-nav qodef--prev"><svg class="qodef-swiper-arrow-left" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" viewBox="0 0 34.2 32.3" xml:space="preserve" style="stroke-width: 2;"><line x1="0.5" y1="16" x2="33.5" y2="16"></line><line x1="0.3" y1="16.5" x2="16.2" y2="0.7"></line><line x1="0" y1="15.4" x2="16.2" y2="31.6"></line></svg></div>
-		<div class="qodef-nav qodef--next"><svg class="qodef-swiper-arrow-right" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" viewBox="0 0 34.2 32.3" xml:space="preserve" style="stroke-width: 2;"><line x1="0" y1="16" x2="33" y2="16"></line><line x1="17.3" y1="0.7" x2="33.2" y2="16.5"></line><line x1="17.3" y1="31.6" x2="33.5" y2="15.4"></line></svg></div>
-	</div>
-</div>
-				</div>
-				</div>
-					</div>
-		</div>
-				<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-5af8a69" data-id="5af8a69" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-332f458 animated-slow elementor-invisible elementor-widget elementor-widget-qi_addons_for_elementor_tabs_vertical" data-id="332f458" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;fadeInRight&quot;}" data-widget_type="qi_addons_for_elementor_tabs_vertical.default">
-				<div class="elementor-widget-container">
-					<div class="qodef-shortcode qodef-m qodef-qi-tabs-vertical qodef-qi-clear qodef-layout--simple qodef-responsive--680 qodef-title-hover--sideline-draw qodef-title-sideline-from-top">
-	<ul class="qodef-tabs-vertical-navigation">
-		<li>
-	<h3 class="qodef-tab-title" role="tab">
-		<a href="#qodef-tab-65c6722">
-			<span class="q-text">
-				Our Goal			</span>
-		</a>
-	</h3>
-</li>
-<li>
-	<h3 class="qodef-tab-title" role="tab">
-		<a href="#qodef-tab-c763f12">
-			<span class="q-text">
-				We are			</span>
-		</a>
-	</h3>
-</li>
-<li>
-	<h3 class="qodef-tab-title" role="tab">
-		<a href="#qodef-tab-6558cd7">
-			<span class="q-text">
-				Values			</span>
-		</a>
-	</h3>
-</li>
-	</ul>
-	<div class="qodef-tabs-vertical-content" id="qodef-tab-65c6722">
-	<p>At Bull Containers, we transform simple containers into unique and modern workspaces, designed to inspire creativity and productivity. Our containers are versatile, sustainable, and fully customizable, ensuring every client gets the workspace they have always dreamed of.</p></div>
-<div class="qodef-tabs-vertical-content" id="qodef-tab-c763f12">
-	<p>We are Bull Containers, an innovative company that transforms containers into unique workspaces. We offer both sale and rental of equipped and designed containers to meet a variety of needs, from offices to service facilities.</p></div>
-<div class="qodef-tabs-vertical-content" id="qodef-tab-6558cd7">
-	<ol><li><p><strong>Innovation:</strong> We believe in constantly seeking new and better ways of doing things.</p></li><li><p><strong>Sustainability:</strong> We are committed to conducting business in a way that protects and preserves the environment.</p></li><li><p><strong>Design:</strong> We are passionate about creating spaces that are both functional and aesthetically pleasing.</p></li><li><p><strong>Customer Service:</strong> We strive to exceed our clients' expectations with every interaction.</p></li><li><p><strong>Quality:</strong> We are committed to delivering the highest quality products and services.</p></li></ol></div>
-</div>
-				</div>
-				</div>
-				<div class="elementor-element elementor-element-61004c9 elementor-widget elementor-widget-spacer" data-id="61004c9" data-element_type="widget" data-e-type="widget" data-widget_type="spacer.default">
-				<div class="elementor-widget-container">
-							<div class="elementor-spacer">
-			<div class="elementor-spacer-inner"></div>
-		</div>
-						</div>
-				</div>
-				<div class="elementor-element elementor-element-2c8b8d6 elementor-align-center elementor-widget elementor-widget-button" data-id="2c8b8d6" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
-				<div class="elementor-widget-container">
-									<div class="elementor-button-wrapper">
-					<a class="elementor-button elementor-button-link elementor-size-md" href="#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjczMzAiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D">
-						<span class="elementor-button-content-wrapper">
-									<span class="elementor-button-text">Click Here For More Info</span>
-					</span>
-					</a>
-				</div>
-								</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-905e789 elementor-section-full_width elementor-section-height-default elementor-section-height-default" data-id="905e789" data-element_type="section" data-e-type="section">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-6c8512f" data-id="6c8512f" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-e3457b4 elementor-widget elementor-widget-qi_addons_for_elementor_image_slider" data-id="e3457b4" data-element_type="widget" data-e-type="widget" data-widget_type="qi_addons_for_elementor_image_slider.default">
-				<div class="elementor-widget-container">
-					<div class="qodef-shortcode qodef-m qodef-qi-image-slider qodef-qi-fslightbox-popup qodef-popup-gallery qodef-image--hover-zoom qodef-col-num--2 qodef-qi-grid qodef-qi-swiper-container qodef-navigation--inside qodef-navigation--hover-move" data-options="{&quot;direction&quot;:&quot;horizontal&quot;,&quot;slidesPerView&quot;:&quot;2&quot;,&quot;spaceBetween&quot;:30,&quot;spaceBetweenTablet&quot;:30,&quot;spaceBetweenMobile&quot;:30,&quot;effect&quot;:&quot;&quot;,&quot;loop&quot;:true,&quot;autoplay&quot;:true,&quot;centeredSlides&quot;:false,&quot;speed&quot;:&quot;&quot;,&quot;speedAnimation&quot;:&quot;&quot;,&quot;outsideNavigation&quot;:&quot;no&quot;,&quot;outsidePagination&quot;:&quot;no&quot;,&quot;unique&quot;:655,&quot;partialValue&quot;:0,&quot;disablePartialValue&quot;:&quot;&quot;,&quot;parallax&quot;:&quot;no&quot;}">
-	<div class="swiper-wrapper">
-		<div class="qodef-e swiper-slide">
-	<div class="qodef-e-inner">
-		<div class="qodef-e-inner-holder">
-							<a class="qodef-popup-item" itemprop="image" href="/wp-content/uploads/2023/07/truck.jpeg" data-type="image" data-fslightbox="gallery-655" data-e-disable-page-transition="”true”">
-							<img loading="lazy" decoding="async" width="1920" height="1103" src="wp-content/uploads/2023/07/truck.jpeg" class="attachment-full size-full" alt="container office" srcset="wp-content/uploads/2023/07/truck.jpeg 1920w, wp-content/uploads/2023/07/truck-300x172.jpeg 300w, wp-content/uploads/2023/07/truck-1024x588.jpeg 1024w, wp-content/uploads/2023/07/truck-768x441.jpeg 768w, wp-content/uploads/2023/07/truck-957x550.jpeg 957w, wp-content/uploads/2023/07/truck-1060x609.jpeg 1060w, wp-content/uploads/2023/07/truck-1536x882.jpeg 1536w, wp-content/uploads/2023/07/truck-550x316.jpeg 550w, wp-content/uploads/2023/07/truck-870x500.jpeg 870w, wp-content/uploads/2023/07/truck-1880x1080.jpeg 1880w" sizes="(max-width: 1920px) 100vw, 1920px">							</a>
-					</div>
-	</div>
-	</div>
-<div class="qodef-e swiper-slide">
-	<div class="qodef-e-inner">
-		<div class="qodef-e-inner-holder">
-							<a class="qodef-popup-item" itemprop="image" href="/wp-content/uploads/2023/07/6.jpg" data-type="image" data-fslightbox="gallery-655" data-e-disable-page-transition="”true”">
-							<img loading="lazy" decoding="async" width="1920" height="1103" src="wp-content/uploads/2023/07/6.jpg" class="attachment-full size-full" alt="container office" srcset="wp-content/uploads/2023/07/6.jpg 1920w, wp-content/uploads/2023/07/6-300x172.jpg 300w, wp-content/uploads/2023/07/6-1024x588.jpg 1024w, wp-content/uploads/2023/07/6-768x441.jpg 768w, wp-content/uploads/2023/07/6-957x550.jpg 957w, wp-content/uploads/2023/07/6-1060x609.jpg 1060w, wp-content/uploads/2023/07/6-1536x882.jpg 1536w, wp-content/uploads/2023/07/6-550x316.jpg 550w, wp-content/uploads/2023/07/6-870x500.jpg 870w, wp-content/uploads/2023/07/6-1880x1080.jpg 1880w" sizes="(max-width: 1920px) 100vw, 1920px">							</a>
-					</div>
-	</div>
-	</div>
-<div class="qodef-e swiper-slide">
-	<div class="qodef-e-inner">
-		<div class="qodef-e-inner-holder">
-							<a class="qodef-popup-item" itemprop="image" href="/wp-content/uploads/2023/07/5.jpg" data-type="image" data-fslightbox="gallery-655" data-e-disable-page-transition="”true”">
-							<img loading="lazy" decoding="async" width="1920" height="1103" src="wp-content/uploads/2023/07/5.jpg" class="attachment-full size-full" alt="container office" srcset="wp-content/uploads/2023/07/5.jpg 1920w, wp-content/uploads/2023/07/5-300x172.jpg 300w, wp-content/uploads/2023/07/5-1024x588.jpg 1024w, wp-content/uploads/2023/07/5-768x441.jpg 768w, wp-content/uploads/2023/07/5-957x550.jpg 957w, wp-content/uploads/2023/07/5-1060x609.jpg 1060w, wp-content/uploads/2023/07/5-1536x882.jpg 1536w, wp-content/uploads/2023/07/5-550x316.jpg 550w, wp-content/uploads/2023/07/5-870x500.jpg 870w, wp-content/uploads/2023/07/5-1880x1080.jpg 1880w" sizes="(max-width: 1920px) 100vw, 1920px">							</a>
-					</div>
-	</div>
-	</div>
-<div class="qodef-e swiper-slide">
-	<div class="qodef-e-inner">
-		<div class="qodef-e-inner-holder">
-							<a class="qodef-popup-item" itemprop="image" href="/wp-content/uploads/2023/07/1.jpg" data-type="image" data-fslightbox="gallery-655" data-e-disable-page-transition="”true”">
-							<img loading="lazy" decoding="async" width="1920" height="1103" src="wp-content/uploads/2023/07/1.jpg" class="attachment-full size-full" alt="container office" srcset="wp-content/uploads/2023/07/1.jpg 1920w, wp-content/uploads/2023/07/1-300x172.jpg 300w, wp-content/uploads/2023/07/1-1024x588.jpg 1024w, wp-content/uploads/2023/07/1-768x441.jpg 768w, wp-content/uploads/2023/07/1-957x550.jpg 957w, wp-content/uploads/2023/07/1-1060x609.jpg 1060w, wp-content/uploads/2023/07/1-1536x882.jpg 1536w, wp-content/uploads/2023/07/1-550x316.jpg 550w, wp-content/uploads/2023/07/1-870x500.jpg 870w, wp-content/uploads/2023/07/1-1880x1080.jpg 1880w" sizes="(max-width: 1920px) 100vw, 1920px">							</a>
-					</div>
-	</div>
-	</div>
-	</div>
-		<div class="swiper-button-prev"><svg class="qodef-swiper-arrow-left" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" viewBox="0 0 34.2 32.3" xml:space="preserve" style="stroke-width: 2;"><line x1="0.5" y1="16" x2="33.5" y2="16"></line><line x1="0.3" y1="16.5" x2="16.2" y2="0.7"></line><line x1="0" y1="15.4" x2="16.2" y2="31.6"></line></svg></div>
-	<div class="swiper-button-next"><svg class="qodef-swiper-arrow-right" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" viewBox="0 0 34.2 32.3" xml:space="preserve" style="stroke-width: 2;"><line x1="0" y1="16" x2="33" y2="16"></line><line x1="17.3" y1="0.7" x2="33.2" y2="16.5"></line><line x1="17.3" y1="31.6" x2="33.5" y2="15.4"></line></svg></div>
-</div>
-				</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-28389524 elementor-section-full_width elementor-section-height-default elementor-section-height-default" data-id="28389524" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-3e07eea7" data-id="3e07eea7" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-265d2eb2 elementor-widget elementor-widget-qi_addons_for_elementor_process" data-id="265d2eb2" data-element_type="widget" data-e-type="widget" data-widget_type="qi_addons_for_elementor_process.default">
-				<div class="elementor-widget-container">
-					<div class="qodef-shortcode qodef-m qodef-qi-process qodef-qi--has-appear qodef-qi-grid qodef-layout--qi-columns qodef-col-num--4 qodef-item-layout--horizontal qodef-responsive--predefined">
-	<div class="qodef-grid-inner">
-		<div class="qodef-e qodef-process-item qodef-grid-item elementor-repeater-item-e90ae08">
-	<div class="qodef-e-inner">
-		<div class="qodef-e-content">
-			<div class="qodef-e-icon-holder">
-	<div class="qodef-e-icon">
-					<span class="qodef-e-item-icon-text">
-				<i aria-hidden="true" class="fas fa-globe-africa"></i>			</span>
-			<div class="qodef-e-number">
-				1.			</div>
-			</div>
-	<div class="qodef-e-line">
-		<div class="qodef-e-line-inner"></div>
-	</div>
-</div>
-				<h3 class="qodef-e-title">
-		Consultation and Customization	</h3>
-				<p class="qodef-e-text">
-		Reach out to us with your specific needs and preferences. Our team will work closely with you to understand your requirements and assist in selecting or customizing the right container office to match your vision.	</p>
-		</div>
-	</div>
-</div>
-<div class="qodef-e qodef-process-item qodef-grid-item elementor-repeater-item-eedc822">
-	<div class="qodef-e-inner">
-		<div class="qodef-e-content">
-			<div class="qodef-e-icon-holder">
-	<div class="qodef-e-icon">
-					<span class="qodef-e-item-icon-text">
-				<i aria-hidden="true" class="far fa-edit"></i>			</span>
-			<div class="qodef-e-number">
-				2.			</div>
-			</div>
-	<div class="qodef-e-line">
-		<div class="qodef-e-line-inner"></div>
-	</div>
-</div>
-				<h3 class="qodef-e-title">
-		Quotation and Agreement	</h3>
-				<p class="qodef-e-text">
-		Based on the customization and services required, we provide a detailed quotation. After a mutual agreement on the terms, we proceed with the contract signing.	</p>
-		</div>
-	</div>
-</div>
-<div class="qodef-e qodef-process-item qodef-grid-item elementor-repeater-item-ba4f0f7">
-	<div class="qodef-e-inner">
-		<div class="qodef-e-content">
-			<div class="qodef-e-icon-holder">
-	<div class="qodef-e-icon">
-					<span class="qodef-e-item-icon-text">
-				<i aria-hidden="true" class="fas fa-truck-loading"></i>			</span>
-			<div class="qodef-e-number">
-				3.			</div>
-			</div>
-	<div class="qodef-e-line">
-		<div class="qodef-e-line-inner"></div>
-	</div>
-</div>
-				<h3 class="qodef-e-title">
-		Construction and Installation	</h3>
-				<p class="qodef-e-text">
-		Our team of skilled professionals will modify the container, incorporating all agreed features and designs. Once completed, we handle all logistics to deliver and install your new container office at your preferred location.	</p>
-		</div>
-	</div>
-</div>
-<div class="qodef-e qodef-process-item qodef-grid-item elementor-repeater-item-a7a238a">
-	<div class="qodef-e-inner">
-		<div class="qodef-e-content">
-			<div class="qodef-e-icon-holder">
-	<div class="qodef-e-icon">
-					<span class="qodef-e-item-icon-text">
-				<i aria-hidden="true" class="fas fa-user-astronaut"></i>			</span>
-			<div class="qodef-e-number">
-				4.			</div>
-			</div>
-	<div class="qodef-e-line">
-		<div class="qodef-e-line-inner"></div>
-	</div>
-</div>
-				<h3 class="qodef-e-title">
-		After-Sales Service	</h3>
-				<p class="qodef-e-text">
-		Once your container office is installed, we offer continued support for any additional requirements or issues that might arise. We're committed to providing you with a seamless and enjoyable workspace experience.	</p>
-		</div>
-	</div>
-</div>
-	</div>
-</div>
-				</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-67338b90 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="67338b90" data-element_type="section" data-e-type="section">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-3c891d14" data-id="3c891d14" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-4e70063a elementor-widget__width-initial elementor-widget elementor-widget-qi_addons_for_elementor_animated_text" data-id="4e70063a" data-element_type="widget" data-e-type="widget" data-widget_type="qi_addons_for_elementor_animated_text.default">
-				<div class="elementor-widget-container">
-					<div class="qodef-shortcode qodef-m qodef-qi-animated-text qodef--animated-by-letter qodef-qi--has-appear qodef--appear-from-right">
-		<h2 class="qodef-m-title">
-		<span class="qodef-e-word-holder">"Building</span> <span class="qodef-e-word-holder">with</span> <span class="qodef-e-word-holder">passion,</span> <span class="qodef-e-word-holder">each</span> <span class="qodef-e-word-holder">project</span> <span class="qodef-e-word-holder">at</span> <span class="qodef-e-word-holder">a</span> <span class="qodef-e-word-holder">time"</span>	</h2>
-</div>
-				</div>
-				</div>
-				<div class="elementor-element elementor-element-fefa369 elementor-widget elementor-widget-image" data-id="fefa369" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
-				<div class="elementor-widget-container">
-																<a href="https://bullchassis.com/3d/3dbullcontainer/index.htm" target="_blank">
-							<img loading="lazy" decoding="async" width="550" height="550" src="wp-content/uploads/2023/07/3d-550x550.png" class="attachment-archy_image_size_3 size-archy_image_size_3 wp-image-7307" alt="3d bull container" srcset="wp-content/uploads/2023/07/3d-550x550.png 550w, wp-content/uploads/2023/07/3d-300x300.png 300w, wp-content/uploads/2023/07/3d-150x150.png 150w, wp-content/uploads/2023/07/3d-500x500.png 500w, wp-content/uploads/2023/07/3d.png 600w" sizes="(max-width: 550px) 100vw, 550px">								</a>
-															</div>
-				</div>
-				<div class="elementor-element elementor-element-77993c1 elementor-widget__width-initial elementor-widget elementor-widget-qi_addons_for_elementor_animated_text" data-id="77993c1" data-element_type="widget" data-e-type="widget" data-widget_type="qi_addons_for_elementor_animated_text.default">
-				<div class="elementor-widget-container">
-					<div class="qodef-shortcode qodef-m qodef-qi-animated-text qodef--animated-by-word qodef--alignment-center qodef-qi--has-appear qodef--appear-from-top">
-		<h2 class="qodef-m-title">
-		<span class="qodef-e-word">See</span> <span class="qodef-e-word">in</span> <span class="qodef-e-word">3D</span>	</h2>
-</div>
-				</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-d94f7dc elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="d94f7dc" data-element_type="section" data-e-type="section">
-							<div class="elementor-background-overlay"></div>
-							<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-4d744e0" data-id="4d744e0" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-b77168f elementor-widget elementor-widget-qi_addons_for_elementor_animated_text" data-id="b77168f" data-element_type="widget" data-e-type="widget" data-widget_type="qi_addons_for_elementor_animated_text.default">
-				<div class="elementor-widget-container">
-					<div class="qodef-shortcode qodef-m qodef-qi-animated-text qodef--animated-by-letter qodef-qi--has-appear qodef--appear-from-right">
-		<h1 class="qodef-m-title">
-		<span class="qodef-e-word-holder">Blog</span>	</h1>
-</div>
-				</div>
-				</div>
-				<div class="elementor-element elementor-element-d02b2bc elementor-invisible elementor-widget elementor-widget-heading" data-id="d02b2bc" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;fadeInUp&quot;}" data-widget_type="heading.default">
-				<div class="elementor-widget-container">
-					<h2 class="elementor-heading-title elementor-size-default">"Our team is comprised of experienced architects, designers, and project managers who share a common goal of creating exceptional spaces.</h2>				</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-94f4f67 animated-slow elementor-section-boxed elementor-section-height-default elementor-section-height-default elementor-invisible" data-id="94f4f67" data-element_type="section" data-e-type="section" data-settings="{&quot;animation&quot;:&quot;fadeInUp&quot;}">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-9b3ac54" data-id="9b3ac54" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-cec39aa elementor-widget elementor-widget-qi_addons_for_elementor_blog_slider" data-id="cec39aa" data-element_type="widget" data-e-type="widget" data-widget_type="qi_addons_for_elementor_blog_slider.default">
-				<div class="elementor-widget-container">
-					<div class="qodef-shortcode qodef-m qodef-addons-blog-slider qodef--list qodef-item-layout--standard qodef-info-no-icons qodef-title--hover-underline qodef-image--hover-zoom-out qodef-qi-grid qodef-qi-swiper-container qodef-item-layout--standard qodef-navigation--outside qodef-pagination--outside qodef-navigation--hover-move" data-options="{&quot;direction&quot;:&quot;horizontal&quot;,&quot;slidesPerView&quot;:&quot;3&quot;,&quot;spaceBetween&quot;:30,&quot;spaceBetweenTablet&quot;:30,&quot;spaceBetweenMobile&quot;:30,&quot;effect&quot;:&quot;&quot;,&quot;loop&quot;:true,&quot;autoplay&quot;:true,&quot;centeredSlides&quot;:false,&quot;speed&quot;:&quot;&quot;,&quot;speedAnimation&quot;:&quot;&quot;,&quot;outsideNavigation&quot;:&quot;yes&quot;,&quot;outsidePagination&quot;:&quot;yes&quot;,&quot;unique&quot;:&quot;1&quot;,&quot;partialValue&quot;:0,&quot;disablePartialValue&quot;:&quot;&quot;,&quot;parallax&quot;:&quot;no&quot;}">
-	<div class="swiper-wrapper">
-		<article class="qodef-e qodef-blog-item swiper-slide qodef-item--landscape post-7367 post type-post status-publish format-standard has-post-thumbnail hentry category-insights tag-container tag-office-buildings tag-workplace is-cat-link-borders-light is-cat-link-rounded">
-	<div class="qodef-e-inner">
-		<div class="qodef-e-media">
-		<div class="qodef-e-media-image">
-		<a itemprop="url" href="/index.php/2023/07/21/redefining-the-workplace-the-rise-of-the-container-office-building/">
-			<img loading="lazy" decoding="async" width="1300" height="650" src="wp-content/uploads/2023/07/2-1300x650.jpg" class="attachment-qi_addons_for_elementor_image_size_landscape size-qi_addons_for_elementor_image_size_landscape" alt="">		</a>
-			</div>
-</div>
-		<div class="qodef-e-content">
-							<div class="qodef-e-info qodef-info--top">
-					<div itemprop="dateCreated" class="qodef-e-info-item qodef-e-info-date entry-date published updated">
-	<a itemprop="url" href="/index.php/2023/07/">
-				July 21, 2023	</a>
-</div>
-<div class="qodef-e-info-item qodef-e-info-category">
-		<a href="/index.php/category/insights/" rel="category tag">Insights</a></div>
-				</div>
-						<div class="qodef-e-text">
-				<h2 itemprop="name" class="qodef-e-title entry-title">
-	<a itemprop="url" class="qodef-e-title-link" href="/index.php/2023/07/21/redefining-the-workplace-the-rise-of-the-container-office-building/">
-		Redefining the Workplace: The Rise of the Container Office Building	</a>
-</h2>
-			</div>
-					</div>
-	</div>
-</article>
-<article class="qodef-e qodef-blog-item swiper-slide qodef-item--landscape post-7362 post type-post status-publish format-standard has-post-thumbnail hentry category-insights tag-bull-containers tag-containers tag-portable is-cat-link-borders-light is-cat-link-rounded">
-	<div class="qodef-e-inner">
-		<div class="qodef-e-media">
-		<div class="qodef-e-media-image">
-		<a itemprop="url" href="/index.php/2023/07/21/on-the-move-efficiency-the-benefits-of-a-portable-office-container/">
-			<img loading="lazy" decoding="async" width="1300" height="650" src="wp-content/uploads/2023/07/3-1300x650.jpg" class="attachment-qi_addons_for_elementor_image_size_landscape size-qi_addons_for_elementor_image_size_landscape" alt="">		</a>
-			</div>
-</div>
-		<div class="qodef-e-content">
-							<div class="qodef-e-info qodef-info--top">
-					<div itemprop="dateCreated" class="qodef-e-info-item qodef-e-info-date entry-date published updated">
-	<a itemprop="url" href="/index.php/2023/07/">
-				July 21, 2023	</a>
-</div>
-<div class="qodef-e-info-item qodef-e-info-category">
-		<a href="/index.php/category/insights/" rel="category tag">Insights</a></div>
-				</div>
-						<div class="qodef-e-text">
-				<h2 itemprop="name" class="qodef-e-title entry-title">
-	<a itemprop="url" class="qodef-e-title-link" href="/index.php/2023/07/21/on-the-move-efficiency-the-benefits-of-a-portable-office-container/">
-		On-the-Move Efficiency: The Benefits of a Portable Office Container	</a>
-</h2>
-			</div>
-					</div>
-	</div>
-</article>
-<article class="qodef-e qodef-blog-item swiper-slide qodef-item--landscape post-7359 post type-post status-publish format-standard has-post-thumbnail hentry category-insights tag-bull-containers tag-containers is-cat-link-borders-light is-cat-link-rounded">
-	<div class="qodef-e-inner">
-		<div class="qodef-e-media">
-		<div class="qodef-e-media-image">
-		<a itemprop="url" href="/index.php/2023/07/21/discover-your-dream-workspace-shipping-container-office-for-sale/">
-			<img loading="lazy" decoding="async" width="1300" height="650" src="wp-content/uploads/2023/07/standing-against-yellow-background-male-worker-is-on-the-location-with-containers-1300x650.jpg" class="attachment-qi_addons_for_elementor_image_size_landscape size-qi_addons_for_elementor_image_size_landscape" alt="Standing against yellow background. Male worker is on the location with containers">		</a>
-			</div>
-</div>
-		<div class="qodef-e-content">
-							<div class="qodef-e-info qodef-info--top">
-					<div itemprop="dateCreated" class="qodef-e-info-item qodef-e-info-date entry-date published updated">
-	<a itemprop="url" href="/index.php/2023/07/">
-				July 21, 2023	</a>
-</div>
-<div class="qodef-e-info-item qodef-e-info-category">
-		<a href="/index.php/category/insights/" rel="category tag">Insights</a></div>
-				</div>
-						<div class="qodef-e-text">
-				<h2 itemprop="name" class="qodef-e-title entry-title">
-	<a itemprop="url" class="qodef-e-title-link" href="/index.php/2023/07/21/discover-your-dream-workspace-shipping-container-office-for-sale/">
-		Discover Your Dream Workspace: Shipping Container Office for Sale	</a>
-</h2>
-			</div>
-					</div>
-	</div>
-</article>
-	</div>
-	</div>
-		<div class="swiper-button-prev swiper-button-outside swiper-button-prev-1"><svg class="qodef-swiper-arrow-left" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" viewBox="0 0 34.2 32.3" xml:space="preserve" style="stroke-width: 2;"><line x1="0.5" y1="16" x2="33.5" y2="16"></line><line x1="0.3" y1="16.5" x2="16.2" y2="0.7"></line><line x1="0" y1="15.4" x2="16.2" y2="31.6"></line></svg></div>
-	<div class="swiper-button-next swiper-button-outside swiper-button-next-1"><svg class="qodef-swiper-arrow-right" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" viewBox="0 0 34.2 32.3" xml:space="preserve" style="stroke-width: 2;"><line x1="0" y1="16" x2="33" y2="16"></line><line x1="17.3" y1="0.7" x2="33.2" y2="16.5"></line><line x1="17.3" y1="31.6" x2="33.5" y2="15.4"></line></svg></div>
-		<div class="swiper-pagination qodef-swiper-pagination-outside swiper-pagination-1"></div>
-				</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-5ae34c17 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="5ae34c17" data-element_type="section" data-e-type="section">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-5e1ad9aa" data-id="5e1ad9aa" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-40835c6c elementor-widget__width-auto animated-slow elementor-invisible elementor-widget elementor-widget-qi_addons_for_elementor_button" data-id="40835c6c" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;fadeInUp&quot;,&quot;_animation_delay&quot;:&quot;200&quot;}" data-widget_type="qi_addons_for_elementor_button.default">
-				<div class="elementor-widget-container">
-					<a class="qodef-shortcode qodef-m qodef-qi-button qodef-html--link qodef-layout--textual qodef-icon--right qodef-hover--icon-move-horizontal-short qodef-text-underline qodef-underline--left" href="https://themes.pixelwars.org/archy/demo-01/contact/" target="_self">
-	<span class="qodef-m-text">Contact Us</span>
-		<span class="qodef-m-icon">
-		<span class="qodef-m-icon-inner">
-			<svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="7px" height="7px" viewBox="1.25 1.25 7 7" xml:space="preserve"><polygon fill="#ffffff" points="1.25,1.25 1.25,2.25 6.543,2.25 1.25,7.543 1.958,8.25 7.25,2.957 7.25,8.25 8.25,8.25 8.25,1.25 8.25,1.25 "></polygon></svg>					</span>
-	</span>
-</a>
-				</div>
-				</div>
-				<div class="elementor-element elementor-element-1d28f1f4 elementor-widget__width-initial elementor-widget elementor-widget-qi_addons_for_elementor_animated_text" data-id="1d28f1f4" data-element_type="widget" data-e-type="widget" data-widget_type="qi_addons_for_elementor_animated_text.default">
-				<div class="elementor-widget-container">
-					<div class="qodef-shortcode qodef-m qodef-qi-animated-text qodef--animated-by-letter qodef-qi--has-appear qodef--appear-from-right">
-		<h1 class="qodef-m-title">
-		<span class="qodef-e-word-holder">"Stay</span> <span class="qodef-e-word-holder">Connected"</span>	</h1>
-</div>
-				</div>
-				</div>
-				<div class="elementor-element elementor-element-300a0227 animated-slow elementor-invisible elementor-widget elementor-widget-heading" data-id="300a0227" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;fadeInUp&quot;}" data-widget_type="heading.default">
-				<div class="elementor-widget-container">
-					<h2 class="elementor-heading-title elementor-size-default">"Stay connected with our team and never miss a design update, industry news, or special offer. Join our community of design enthusiasts.</h2>				</div>
-				</div>
-					</div>
-		</div>
-				<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-18b251ca" data-id="18b251ca" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap">
-							</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-8fb4de6 elementor-section-height-min-height elementor-section-stretched elementor-section-boxed elementor-section-height-default elementor-section-items-middle" data-id="8fb4de6" data-element_type="section" data-e-type="section" data-settings="{&quot;stretch_section&quot;:&quot;section-stretched&quot;,&quot;background_background&quot;:&quot;classic&quot;}">
-							<div class="elementor-background-overlay"></div>
-							<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-a2cf546" data-id="a2cf546" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-df3cd1e animated-slow elementor-invisible elementor-widget elementor-widget-qi_addons_for_elementor_typeout_text" data-id="df3cd1e" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;fadeInUp&quot;}" data-widget_type="qi_addons_for_elementor_typeout_text.default">
-				<div class="elementor-widget-container">
-					<div class="qodef-shortcode qodef-m qodef-qi-typeout-text" data-strings="[&quot;&quot;]">
-	<h1 class="qodef-m-text">
-					Have a project in mind?				<span class="qodef-typeout-holder">
-			<span class="qodef-typeout"></span>
-		</span>
-	</h1>
-</div>
-				</div>
-				</div>
-				<div class="elementor-element elementor-element-c282837 animated-slow elementor-invisible elementor-widget elementor-widget-qi_addons_for_elementor_typeout_text" data-id="c282837" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;fadeInUp&quot;}" data-widget_type="qi_addons_for_elementor_typeout_text.default">
-				<div class="elementor-widget-container">
-					<div class="qodef-shortcode qodef-m qodef-qi-typeout-text" data-strings="[&quot;Hello&quot;,&quot;Hola&quot;,&quot;Bonjour&quot;,&quot;Zdravstvuyte&quot;,&quot;N\u01d0n h\u01ceo&quot;]">
-	<h2 class="qodef-m-text">
-					Do not hesitate to say				<span class="qodef-typeout-holder">
-			<span class="qodef-typeout"></span>
-		</span>
-	</h2>
-</div>
-				</div>
-				</div>
-				<div class="elementor-element elementor-element-0a29242 elementor-widget__width-auto animated-slow elementor-invisible elementor-widget elementor-widget-qi_addons_for_elementor_button" data-id="0a29242" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;fadeInUp&quot;,&quot;_animation_delay&quot;:&quot;200&quot;}" data-widget_type="qi_addons_for_elementor_button.default">
-				<div class="elementor-widget-container">
-					<a class="qodef-shortcode qodef-m qodef-qi-button qodef-html--link qodef-layout--outlined qodef-type--icon-boxed qodef-icon--right qodef-hover--icon-move-horizontal-short qodef-text-underline qodef-underline--left" href="#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjczMzAiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D" target="_self">
-	<span class="qodef-m-text">Let's Talk</span>
-		<span class="qodef-m-icon">
-		<span class="qodef-m-icon-inner">
-			<svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="7px" height="7px" viewBox="1.25 1.25 7 7" xml:space="preserve"><polygon fill="#ffffff" points="1.25,1.25 1.25,2.25 6.543,2.25 1.25,7.543 1.958,8.25 7.25,2.957 7.25,8.25 8.25,8.25 8.25,1.25 8.25,1.25 "></polygon></svg>					</span>
-	</span>
-</a>
-				</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-7238737 elementor-section-stretched elementor-section-height-min-height elementor-section-boxed elementor-section-height-default elementor-section-items-middle" data-id="7238737" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;stretch_section&quot;:&quot;section-stretched&quot;}">
-							<div class="elementor-background-overlay"></div>
-							<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-a12c627" data-id="a12c627" data-element_type="column" data-e-type="column" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-1082e9c elementor-widget elementor-widget-heading" data-id="1082e9c" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
-				<div class="elementor-widget-container">
-					<h5 class="elementor-heading-title elementor-size-default">Houston Office </h5>				</div>
-				</div>
-				<div class="elementor-element elementor-element-73b1318 elementor-align-start elementor-mobile-align-start elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="73b1318" data-element_type="widget" data-e-type="widget" data-widget_type="icon-list.default">
-				<div class="elementor-widget-container">
-							<ul class="elementor-icon-list-items">
-							<li class="elementor-icon-list-item">
-											<a href="tel:%20+1%20844%20424%209946">
-
-											<span class="elementor-icon-list-text">844 424 9946</span>
-											</a>
-									</li>
-								<li class="elementor-icon-list-item">
-											<a href="#">
-
-											<span class="elementor-icon-list-text"><span class="__cf_email__" data-cfemail="e794868b8294a785928b8b848f8694948e94c984888a">[email&nbsp;protected]</span></span>
-											</a>
-									</li>
-						</ul>
-						</div>
-				</div>
-				<div class="elementor-element elementor-element-24788c8 elementor-align-start elementor-mobile-align-center elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="24788c8" data-element_type="widget" data-e-type="widget" data-widget_type="icon-list.default">
-				<div class="elementor-widget-container">
-							<ul class="elementor-icon-list-items">
-							<li class="elementor-icon-list-item">
-											<a href="#">
-
-											<span class="elementor-icon-list-text">4811 N McCarty St Suite B, Houston, TX 77013, USA</span>
-											</a>
-									</li>
-								<li class="elementor-icon-list-item">
-											<a href="#">
-
-											<span class="elementor-icon-list-text"></span>
-											</a>
-									</li>
-						</ul>
-						</div>
-				</div>
-					</div>
-		</div>
-				<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-a171557" data-id="a171557" data-element_type="column" data-e-type="column" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-			<div class="elementor-widget-wrap">
-							</div>
-		</div>
-				<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-ac6bbe0" data-id="ac6bbe0" data-element_type="column" data-e-type="column" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-1b96c73 elementor-widget__width-initial elementor-widget elementor-widget-image" data-id="1b96c73" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
-				<div class="elementor-widget-container">
-																<a href="https://bullchassis.com/" target="_blank">
-							<img loading="lazy" decoding="async" width="710" height="309" src="wp-content/uploads/2024/08/BULL-CHASSIS_Mesa-de-trabajo-1-copia-e1723484754885-1024x445.png" class="attachment-large size-large wp-image-7435" alt="" srcset="wp-content/uploads/2024/08/BULL-CHASSIS_Mesa-de-trabajo-1-copia-e1723484754885-1024x445.png 1024w, wp-content/uploads/2024/08/BULL-CHASSIS_Mesa-de-trabajo-1-copia-e1723484754885-300x130.png 300w, wp-content/uploads/2024/08/BULL-CHASSIS_Mesa-de-trabajo-1-copia-e1723484754885-768x334.png 768w, wp-content/uploads/2024/08/BULL-CHASSIS_Mesa-de-trabajo-1-copia-e1723484754885-1266x550.png 1266w, wp-content/uploads/2024/08/BULL-CHASSIS_Mesa-de-trabajo-1-copia-e1723484754885-1060x461.png 1060w, wp-content/uploads/2024/08/BULL-CHASSIS_Mesa-de-trabajo-1-copia-e1723484754885-550x239.png 550w, wp-content/uploads/2024/08/BULL-CHASSIS_Mesa-de-trabajo-1-copia-e1723484754885-1151x500.png 1151w, wp-content/uploads/2024/08/BULL-CHASSIS_Mesa-de-trabajo-1-copia-e1723484754885.png 1284w" sizes="(max-width: 710px) 100vw, 710px">								</a>
-															</div>
-				</div>
-				<div class="elementor-element elementor-element-78123a0 elementor-widget__width-initial elementor-widget elementor-widget-image" data-id="78123a0" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
-				<div class="elementor-widget-container">
-																<a href="https://alpha-tauro.com/" target="_blank">
-							<img loading="lazy" decoding="async" width="710" height="379" src="wp-content/uploads/2024/08/ALPHA-TAURO_Mesa-de-trabajo-1-copia-e1723484881440-1024x546.png" class="attachment-large size-large wp-image-7436" alt="" srcset="wp-content/uploads/2024/08/ALPHA-TAURO_Mesa-de-trabajo-1-copia-e1723484881440-1024x546.png 1024w, wp-content/uploads/2024/08/ALPHA-TAURO_Mesa-de-trabajo-1-copia-e1723484881440-300x160.png 300w, wp-content/uploads/2024/08/ALPHA-TAURO_Mesa-de-trabajo-1-copia-e1723484881440-768x410.png 768w, wp-content/uploads/2024/08/ALPHA-TAURO_Mesa-de-trabajo-1-copia-e1723484881440-550x293.png 550w, wp-content/uploads/2024/08/ALPHA-TAURO_Mesa-de-trabajo-1-copia-e1723484881440-937x500.png 937w, wp-content/uploads/2024/08/ALPHA-TAURO_Mesa-de-trabajo-1-copia-e1723484881440.png 1031w" sizes="(max-width: 710px) 100vw, 710px">								</a>
-															</div>
-				</div>
-				<div class="elementor-element elementor-element-a77237e elementor-widget__width-initial elementor-widget elementor-widget-image" data-id="a77237e" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
-				<div class="elementor-widget-container">
-																<a href="https://bullleasing.com/" target="_blank">
-							<img loading="lazy" decoding="async" width="710" height="548" src="wp-content/uploads/2024/08/BULL-LEASING_Mesa-de-trabajo-1-copia-1024x791.png" class="attachment-large size-large wp-image-7442" alt="" srcset="wp-content/uploads/2024/08/BULL-LEASING_Mesa-de-trabajo-1-copia-1024x791.png 1024w, wp-content/uploads/2024/08/BULL-LEASING_Mesa-de-trabajo-1-copia-1060x819.png 1060w, wp-content/uploads/2024/08/BULL-LEASING_Mesa-de-trabajo-1-copia-1536x1187.png 1536w, wp-content/uploads/2024/08/BULL-LEASING_Mesa-de-trabajo-1-copia-1398x1080.png 1398w" sizes="(max-width: 710px) 100vw, 710px">								</a>
-															</div>
-				</div>
-				<div class="elementor-element elementor-element-d723f5d elementor-widget__width-initial elementor-widget elementor-widget-image" data-id="d723f5d" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
-				<div class="elementor-widget-container">
-																<a href="https://bullgpstracking.com/" target="_blank">
-							<img loading="lazy" decoding="async" width="710" height="548" src="wp-content/uploads/2024/08/BULL-GPS_Mesa-de-trabajo-1-copia-1024x791.png" class="attachment-large size-large wp-image-7443" alt="" srcset="wp-content/uploads/2024/08/BULL-GPS_Mesa-de-trabajo-1-copia-1024x791.png 1024w, wp-content/uploads/2024/08/BULL-GPS_Mesa-de-trabajo-1-copia-768x593.png 768w, wp-content/uploads/2024/08/BULL-GPS_Mesa-de-trabajo-1-copia-1060x819.png 1060w, wp-content/uploads/2024/08/BULL-GPS_Mesa-de-trabajo-1-copia-1536x1187.png 1536w, wp-content/uploads/2024/08/BULL-GPS_Mesa-de-trabajo-1-copia-1398x1080.png 1398w" sizes="(max-width: 710px) 100vw, 710px">								</a>
-															</div>
-				</div>
-				<div class="elementor-element elementor-element-350c371 elementor-widget__width-initial elementor-widget elementor-widget-image" data-id="350c371" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
-				<div class="elementor-widget-container">
-																<a href="https://www.lordinternationalgloves.com/" target="_blank">
-							<img loading="lazy" decoding="async" width="500" height="168" src="wp-content/uploads/2024/01/LIG-e1705355268924.png" class="attachment-large size-large wp-image-7401" alt="" srcset="wp-content/uploads/2024/01/LIG-e1705355268924.png 500w, wp-content/uploads/2024/01/LIG-e1705355268924-300x101.png 300w" sizes="(max-width: 500px) 100vw, 500px">								</a>
-															</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				</div>
-		        <footer id="colophon" class="site-footer" role="contentinfo">
-									<div class="footer-widgets widget-area">
-							<div class="layout-medium">
-								<div class="row">
-																					<div class="col-sm-6 col-lg-3">
-																									</div> <!-- .col-sm-6 .col-lg-3 -->
-												<div class="col-sm-6 col-lg-3">
-																									</div> <!-- .col-sm-6 .col-lg-3 -->
-												<div class="col-sm-6 col-lg-3">
-																									</div> <!-- .col-sm-6 .col-lg-3 -->
-												<div class="col-sm-6 col-lg-3">
-													<aside id="block-9" class="widget widget_block">
-<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-9d6595d7 wp-block-columns-is-layout-flex">
-<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow"></div>
-</div>
-</aside>												</div> <!-- .col-sm-6 .col-lg-3 -->
-																			</div> <!-- .row -->
-							</div> <!-- .layout-medium -->
-						</div> <!-- .footer-widgets .widget-area -->
-											<div class="site-info">
-							
-<p>©2023 <a href="https://ceosnew.media/" target="_blank" rel="noreferrer noopener">Q Ceos NM</a></p>
-						</div> <!-- .site-info -->
-							</footer> <!-- #colophon .site-footer -->
-	</div>
-    
-	<script data-cfasync="false" src="cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="speculationrules">
-{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/archy-child/*","/wp-content/themes/archy-wp/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
-</script>
-		<div data-elementor-type="popup" data-elementor-id="7330" class="elementor elementor-7330 elementor-location-popup" data-elementor-settings="{&quot;a11y_navigation&quot;:&quot;yes&quot;,&quot;timing&quot;:[]}" data-elementor-post-type="elementor_library">
-					<section class="elementor-section elementor-top-section elementor-element elementor-element-13fc85d elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="13fc85d" data-element_type="section" data-e-type="section">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-e97e7c7" data-id="e97e7c7" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-11e09a1 elementor-widget elementor-widget-heading" data-id="11e09a1" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
-				<div class="elementor-widget-container">
-					<h1 class="elementor-heading-title elementor-size-default">Ask for your quote</h1>				</div>
-				</div>
-				<div class="elementor-element elementor-element-8e06620 elementor-widget elementor-widget-heading" data-id="8e06620" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
-				<div class="elementor-widget-container">
-					<h2 class="elementor-heading-title elementor-size-default">Contact us today!</h2>				</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<section class="elementor-section elementor-top-section elementor-element elementor-element-a4f17e8 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="a4f17e8" data-element_type="section" data-e-type="section">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-5e05a1d" data-id="5e05a1d" data-element_type="column" data-e-type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-65d2752 elementor-button-align-end elementor-widget elementor-widget-form" data-id="65d2752" data-element_type="widget" data-e-type="widget" data-settings="{&quot;step_next_label&quot;:&quot;Next&quot;,&quot;step_previous_label&quot;:&quot;Previous&quot;,&quot;button_width&quot;:&quot;100&quot;,&quot;step_type&quot;:&quot;number_text&quot;,&quot;step_icon_shape&quot;:&quot;circle&quot;}" data-widget_type="form.default">
-				<div class="elementor-widget-container">
-							<form class="elementor-form" method="post" name="New Form">
-			<input type="hidden" name="post_id" value="7330">
-			<input type="hidden" name="form_id" value="65d2752">
-			<input type="hidden" name="referer_title" value="">
-
-							<input type="hidden" name="queried_id" value="2720">
-			
-			<div class="elementor-form-fields-wrapper elementor-labels-">
-								<div class="elementor-field-type-text elementor-field-group elementor-column elementor-field-group-name elementor-col-50 elementor-field-required">
-												<label for="form-field-name" class="elementor-field-label elementor-screen-only">
-								Name							</label>
-														<input size="1" type="text" name="form_fields[name]" id="form-field-name" class="elementor-field elementor-size-sm  elementor-field-textual" placeholder="Name" required="required">
-											</div>
-								<div class="elementor-field-type-text elementor-field-group elementor-column elementor-field-group-field_22cad52 elementor-col-50 elementor-field-required">
-												<label for="form-field-field_22cad52" class="elementor-field-label elementor-screen-only">
-								Phone Number							</label>
-														<input size="1" type="text" name="form_fields[field_22cad52]" id="form-field-field_22cad52" class="elementor-field elementor-size-sm  elementor-field-textual" placeholder="Phone Number" required="required">
-											</div>
-								<div class="elementor-field-type-email elementor-field-group elementor-column elementor-field-group-email elementor-col-50 elementor-field-required">
-												<label for="form-field-email" class="elementor-field-label elementor-screen-only">
-								Email							</label>
-														<input size="1" type="email" name="form_fields[email]" id="form-field-email" class="elementor-field elementor-size-sm  elementor-field-textual" placeholder="Email" required="required">
-											</div>
-								<div class="elementor-field-type-text elementor-field-group elementor-column elementor-field-group-field_8b483a7 elementor-col-50">
-												<label for="form-field-field_8b483a7" class="elementor-field-label elementor-screen-only">
-								Company Name							</label>
-														<input size="1" type="text" name="form_fields[field_8b483a7]" id="form-field-field_8b483a7" class="elementor-field elementor-size-sm  elementor-field-textual" placeholder="Company Name">
-											</div>
-								<div class="elementor-field-type-textarea elementor-field-group elementor-column elementor-field-group-message elementor-col-100">
-												<label for="form-field-message" class="elementor-field-label elementor-screen-only">
-								Comment							</label>
-						<textarea class="elementor-field-textual elementor-field  elementor-size-sm" name="form_fields[message]" id="form-field-message" rows="4" placeholder="Comment"></textarea>				</div>
-								<div class="elementor-field-type-recaptcha elementor-field-group elementor-column elementor-field-group-field_88ff7c9 elementor-col-100">
-					<div class="elementor-field" id="form-field-field_88ff7c9"><div class="elementor-g-recaptcha" data-sitekey="6Ld5WlYoAAAAAPK_7qR-AtbeAEltxzw0c3phebMt" data-type="v2_checkbox" data-theme="light" data-size="normal"></div></div>				</div>
-								<div class="elementor-field-group elementor-column elementor-field-type-submit elementor-col-100 e-form__buttons">
-					<button class="elementor-button elementor-size-md" type="submit">
-						<span class="elementor-button-content-wrapper">
-																						<span class="elementor-button-text">Send</span>
-													</span>
-					</button>
-				</div>
-			</div>
-		</form>
-						</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				</div>
-					<script>
-				const lazyloadRunObserver = () => {
-					const lazyloadBackgrounds = document.querySelectorAll( `.e-con.e-parent:not(.e-lazyloaded)` );
-					const lazyloadBackgroundObserver = new IntersectionObserver( ( entries ) => {
-						entries.forEach( ( entry ) => {
-							if ( entry.isIntersecting ) {
-								let lazyloadBackground = entry.target;
-								if( lazyloadBackground ) {
-									lazyloadBackground.classList.add( 'e-lazyloaded' );
-								}
-								lazyloadBackgroundObserver.unobserve( entry.target );
-							}
-						});
-					}, { rootMargin: '200px 0px 200px 0px' } );
-					lazyloadBackgrounds.forEach( ( lazyloadBackground ) => {
-						lazyloadBackgroundObserver.observe( lazyloadBackground );
-					} );
-				};
-				const events = [
-					'DOMContentLoaded',
-					'elementor/lazyload/observe',
-				];
-				events.forEach( ( event ) => {
-					document.addEventListener( event, lazyloadRunObserver );
-				} );
-			</script>
-			<style id="core-block-supports-inline-css" type="text/css">
-.wp-container-core-columns-is-layout-9d6595d7{flex-wrap:nowrap;}
-/*# sourceURL=core-block-supports-inline-css */
-</style>
-<link rel="stylesheet" id="elementor-post-7330-css" href="wp-content/uploads/elementor/css/post-7330_ver%3D1776375459.css" type="text/css" media="all">
-<link rel="stylesheet" id="widget-form-css" href="wp-content/plugins/elementor-pro/assets/css/widget-form.min_ver%3D3.28.2.css" type="text/css" media="all">
-<link rel="stylesheet" id="e-popup-css" href="wp-content/plugins/elementor-pro/assets/css/conditionals/popup.min_ver%3D3.28.2.css" type="text/css" media="all">
-<script type="text/javascript" src="wp-includes/js/jquery/ui/core.min_ver%3D1.13.3.js" id="jquery-ui-core-js"></script>
-<script type="text/javascript" id="qi-addons-for-elementor-script-js-extra">
-/* <![CDATA[ */
-var qodefQiAddonsGlobal = {"vars":{"adminBarHeight":0,"iconArrowLeft":"\u003Csvg  xmlns=\"http://www.w3.org/2000/svg\" x=\"0px\" y=\"0px\" viewBox=\"0 0 34.2 32.3\" xml:space=\"preserve\" style=\"stroke-width: 2;\"\u003E\u003Cline x1=\"0.5\" y1=\"16\" x2=\"33.5\" y2=\"16\"/\u003E\u003Cline x1=\"0.3\" y1=\"16.5\" x2=\"16.2\" y2=\"0.7\"/\u003E\u003Cline x1=\"0\" y1=\"15.4\" x2=\"16.2\" y2=\"31.6\"/\u003E\u003C/svg\u003E","iconArrowRight":"\u003Csvg  xmlns=\"http://www.w3.org/2000/svg\" x=\"0px\" y=\"0px\" viewBox=\"0 0 34.2 32.3\" xml:space=\"preserve\" style=\"stroke-width: 2;\"\u003E\u003Cline x1=\"0\" y1=\"16\" x2=\"33\" y2=\"16\"/\u003E\u003Cline x1=\"17.3\" y1=\"0.7\" x2=\"33.2\" y2=\"16.5\"/\u003E\u003Cline x1=\"17.3\" y1=\"31.6\" x2=\"33.5\" y2=\"15.4\"/\u003E\u003C/svg\u003E","iconClose":"\u003Csvg  xmlns=\"http://www.w3.org/2000/svg\" x=\"0px\" y=\"0px\" viewBox=\"0 0 9.1 9.1\" xml:space=\"preserve\"\u003E\u003Cg\u003E\u003Cpath d=\"M8.5,0L9,0.6L5.1,4.5L9,8.5L8.5,9L4.5,5.1L0.6,9L0,8.5L4,4.5L0,0.6L0.6,0L4.5,4L8.5,0z\"/\u003E\u003C/g\u003E\u003C/svg\u003E"}};
-//# sourceURL=qi-addons-for-elementor-script-js-extra
-/* ]]> */
-</script>
-<script type="text/javascript" src="wp-content/plugins/qi-addons-for-elementor/assets/js/main.min_ver%3D1.9.6.js" id="qi-addons-for-elementor-script-js"></script>
-<script type="text/javascript" src="wp-content/themes/archy-wp/js/jquery.fitvids.js" id="fitvids-js"></script>
-<script type="text/javascript" src="wp-content/themes/archy-wp/js/jarallax.min.js" id="jarallax-js"></script>
-<script type="text/javascript" src="wp-content/themes/archy-wp/js/jarallax-video.min.js" id="jarallax-video-js"></script>
-<script type="text/javascript" src="wp-content/themes/archy-wp/js/fluidbox/jquery.fluidbox.min.js" id="fluidbox-js"></script>
-<script type="text/javascript" src="wp-content/themes/archy-wp/js/jquery-validation/jquery.validate.js" id="jqueryvalidation-js"></script>
-<script type="text/javascript" id="jqueryvalidation-js-after">
-/* <![CDATA[ */
-(function($) { "use strict";
-$.extend($.validator.messages, {
-required: "This field is required.",
-remote: "Please fix this field.",
-email: "Please enter a valid email address.",
-url: "Please enter a valid URL.",
-date: "Please enter a valid date.",
-dateISO: "Please enter a valid date ( ISO ).",
-number: "Please enter a valid number.",
-digits: "Please enter only digits.",
-equalTo: "Please enter the same value again.",
-maxlength: $.validator.format("Please enter no more than {0} characters."),
-minlength: $.validator.format("Please enter at least {0} characters."),
-rangelength: $.validator.format("Please enter a value between {0} and {1} characters long."),
-range: $.validator.format("Please enter a value between {0} and {1}."),
-max: $.validator.format("Please enter a value less than or equal to {0}."),
-min: $.validator.format("Please enter a value greater than or equal to {0}."),
-step: $.validator.format("Please enter a multiple of {0}.")
-});
-})(jQuery);
-//# sourceURL=jqueryvalidation-js-after
-/* ]]> */
-</script>
-<script type="text/javascript" src="wp-content/plugins/qi-addons-for-elementor/inc/masonry/assets/js/plugins/isotope.pkgd.min_ver%3D3.0.6.js" id="isotope-js"></script>
-<script type="text/javascript" src="wp-content/themes/archy-wp/js/jquery.magnific-popup/jquery.magnific-popup.min.js" id="magnific-popup-js"></script>
-<script type="text/javascript" src="wp-content/themes/archy-wp/js/owl-carousel/owl.carousel.min.js" id="owl-carousel-js"></script>
-<script type="text/javascript" src="wp-includes/js/imagesloaded.min_ver%3D5.0.0.js" id="imagesloaded-js"></script>
-<script type="text/javascript" src="wp-content/themes/archy-wp/js/jquery.collagePlus.min.js" id="collagePlus-js"></script>
-<script type="text/javascript" src="wp-content/themes/archy-wp/js/jquery.fittext.js" id="fittext-js"></script>
-<script type="text/javascript" src="wp-content/themes/archy-wp/js/resize-sensor.js" id="resize-sensor-js"></script>
-<script type="text/javascript" src="wp-content/themes/archy-wp/js/jquery.sticky-sidebar.min.js" id="sticky-sidebar-js"></script>
-<script type="text/javascript" src="wp-content/themes/archy-wp/js/main.js" id="archy-main-js"></script>
-
-<script type="text/javascript" src="wp-content/plugins/pixelwars-core/themes/global/js/shortcodes.js" id="pixelwars-core-shortcodes-js"></script>
-<script type="text/javascript" src="wp-content/plugins/elementor/assets/js/webpack.runtime.min_ver%3D4.0.2.js" id="elementor-webpack-runtime-js"></script>
-<script type="text/javascript" src="wp-content/plugins/elementor/assets/js/frontend-modules.min_ver%3D4.0.2.js" id="elementor-frontend-modules-js"></script>
-<script type="text/javascript" id="elementor-frontend-js-before">
-/* <![CDATA[ */
-var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Share on Facebook","shareOnTwitter":"Share on Twitter","pinIt":"Pin it","download":"Download","downloadImage":"Download image","fullscreen":"Fullscreen","zoom":"Zoom","share":"Share","playVideo":"Play Video","previous":"Previous","next":"Next","close":"Close","a11yCarouselPrevSlideMessage":"Previous slide","a11yCarouselNextSlideMessage":"Next slide","a11yCarouselFirstSlideMessage":"This is the first slide","a11yCarouselLastSlideMessage":"This is the last slide","a11yCarouselPaginationBulletMessage":"Go to slide"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Mobile Portrait","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Landscape","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet Portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet Landscape","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Laptop","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"Widescreen","value":2400,"default_value":2400,"direction":"min","is_enabled":false}},"hasCustomBreakpoints":false},"version":"4.0.2","is_static":false,"experimentalFeatures":{"additional_custom_breakpoints":true,"theme_builder_v2":true,"global_classes_should_enforce_capabilities":true,"e_variables":true,"e_opt_in_v4_page":true,"e_components":true,"e_interactions":true,"e_widget_creation":true,"import-export-customization":true},"urls":{"assets":"https:\/\/bullcontainers.com\/wp-content\/plugins\/elementor\/assets\/","ajaxurl":"https:\/\/bullcontainers.com\/wp-admin\/admin-ajax.php","uploadUrl":"https:\/\/bullcontainers.com\/wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"791ed6f73f","atomicFormsSendForm":"72fead4c78"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_tablet"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description"},"post":{"id":2720,"title":"Bull%20Containers","excerpt":"","featuredImage":false}};
-//# sourceURL=elementor-frontend-js-before
-/* ]]> */
-</script>
-<script type="text/javascript" src="wp-content/plugins/elementor/assets/js/frontend.min_ver%3D4.0.2.js" id="elementor-frontend-js"></script>
-<script type="text/javascript" src="wp-includes/js/jquery/ui/tabs.min_ver%3D1.13.3.js" id="jquery-ui-tabs-js"></script>
-<script type="text/javascript" src="wp-content/plugins/qi-addons-for-elementor/assets/plugins/fslightbox/fslightbox.min_ver%3D6.9.4.js" id="fslightbox-js"></script>
-<script type="text/javascript" src="wp-content/plugins/qi-addons-for-elementor/assets/plugins/swiper/8.4.5/swiper.min_ver%3D8.4.5.js" id="swiper-js"></script>
-<script type="text/javascript" src="wp-content/plugins/qi-addons-for-elementor/inc/masonry/assets/js/plugins/packery-mode.pkgd.min_ver%3D2.0.1.js" id="packery-js"></script>
-<script type="text/javascript" id="mediaelement-core-js-before">
-/* <![CDATA[ */
-var mejsL10n = {"language":"en","strings":{"mejs.download-file":"Download File","mejs.install-flash":"You are using a browser that does not have Flash player enabled or installed. Please turn on your Flash player plugin or download the latest version from https://get.adobe.com/flashplayer/","mejs.fullscreen":"Fullscreen","mejs.play":"Play","mejs.pause":"Pause","mejs.time-slider":"Time Slider","mejs.time-help-text":"Use Left/Right Arrow keys to advance one second, Up/Down arrows to advance ten seconds.","mejs.live-broadcast":"Live Broadcast","mejs.volume-help-text":"Use Up/Down Arrow keys to increase or decrease volume.","mejs.unmute":"Unmute","mejs.mute":"Mute","mejs.volume-slider":"Volume Slider","mejs.video-player":"Video Player","mejs.audio-player":"Audio Player","mejs.captions-subtitles":"Captions/Subtitles","mejs.captions-chapters":"Chapters","mejs.none":"None","mejs.afrikaans":"Afrikaans","mejs.albanian":"Albanian","mejs.arabic":"Arabic","mejs.belarusian":"Belarusian","mejs.bulgarian":"Bulgarian","mejs.catalan":"Catalan","mejs.chinese":"Chinese","mejs.chinese-simplified":"Chinese (Simplified)","mejs.chinese-traditional":"Chinese (Traditional)","mejs.croatian":"Croatian","mejs.czech":"Czech","mejs.danish":"Danish","mejs.dutch":"Dutch","mejs.english":"English","mejs.estonian":"Estonian","mejs.filipino":"Filipino","mejs.finnish":"Finnish","mejs.french":"French","mejs.galician":"Galician","mejs.german":"German","mejs.greek":"Greek","mejs.haitian-creole":"Haitian Creole","mejs.hebrew":"Hebrew","mejs.hindi":"Hindi","mejs.hungarian":"Hungarian","mejs.icelandic":"Icelandic","mejs.indonesian":"Indonesian","mejs.irish":"Irish","mejs.italian":"Italian","mejs.japanese":"Japanese","mejs.korean":"Korean","mejs.latvian":"Latvian","mejs.lithuanian":"Lithuanian","mejs.macedonian":"Macedonian","mejs.malay":"Malay","mejs.maltese":"Maltese","mejs.norwegian":"Norwegian","mejs.persian":"Persian","mejs.polish":"Polish","mejs.portuguese":"Portuguese","mejs.romanian":"Romanian","mejs.russian":"Russian","mejs.serbian":"Serbian","mejs.slovak":"Slovak","mejs.slovenian":"Slovenian","mejs.spanish":"Spanish","mejs.swahili":"Swahili","mejs.swedish":"Swedish","mejs.tagalog":"Tagalog","mejs.thai":"Thai","mejs.turkish":"Turkish","mejs.ukrainian":"Ukrainian","mejs.vietnamese":"Vietnamese","mejs.welsh":"Welsh","mejs.yiddish":"Yiddish"}};
-//# sourceURL=mediaelement-core-js-before
-/* ]]> */
-</script>
-<script type="text/javascript" src="wp-includes/js/mediaelement/mediaelement-and-player.min_ver%3D4.2.17.js" id="mediaelement-core-js"></script>
-<script type="text/javascript" src="wp-includes/js/mediaelement/mediaelement-migrate.min_ver%3D6.9.4.js" id="mediaelement-migrate-js"></script>
-<script type="text/javascript" id="mediaelement-js-extra">
-/* <![CDATA[ */
-var _wpmejsSettings = {"pluginPath":"/wp-includes/js/mediaelement/","classPrefix":"mejs-","stretching":"responsive","audioShortcodeLibrary":"mediaelement","videoShortcodeLibrary":"mediaelement"};
-//# sourceURL=mediaelement-js-extra
-/* ]]> */
-</script>
-<script type="text/javascript" src="wp-includes/js/mediaelement/wp-mediaelement.min_ver%3D6.9.4.js" id="wp-mediaelement-js"></script>
-<script type="text/javascript" src="wp-includes/js/mediaelement/renderers/vimeo.min_ver%3D4.2.17.js" id="mediaelement-vimeo-js"></script>
-<script type="text/javascript" src="wp-content/plugins/qi-addons-for-elementor/inc/shortcodes/typeout-text/assets/js/plugins/typed_ver%3D1.js" id="typed-js"></script>
-<script type="text/javascript" src="wp-content/plugins/bdthemes-prime-slider-lite/assets/js/prime-slider-site.min_ver%3D4.1.13.js" id="prime-slider-site-js"></script>
-<script type="text/javascript" src="https://www.google.com/recaptcha/api.js?render=explicit&amp;ver=3.28.2" id="elementor-recaptcha-api-js"></script>
-<script type="text/javascript" src="wp-includes/js/dist/hooks.min_ver%3Ddd5603f07f9220ed27f1.js" id="wp-hooks-js"></script>
-<script type="text/javascript" src="wp-includes/js/dist/i18n.min_ver%3Dc26c3dc7bed366793375.js" id="wp-i18n-js"></script>
-<script type="text/javascript" id="wp-i18n-js-after">
-/* <![CDATA[ */
-wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
-//# sourceURL=wp-i18n-js-after
-/* ]]> */
-</script>
-<script type="text/javascript" src="wp-content/plugins/qi-addons-for-elementor/inc/plugins/elementor/assets/js/elementor_ver%3D6.9.4.js" id="qi-addons-for-elementor-elementor-js"></script>
-<script type="text/javascript" src="wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min_ver%3D3.28.2.js" id="elementor-pro-webpack-runtime-js"></script>
-<script type="text/javascript" id="elementor-pro-frontend-js-before">
-/* <![CDATA[ */
-var ElementorProFrontendConfig = {"ajaxurl":"https:\/\/bullcontainers.com\/wp-admin\/admin-ajax.php","nonce":"bd9b897e7b","urls":{"assets":"https:\/\/bullcontainers.com\/wp-content\/plugins\/elementor-pro\/assets\/","rest":"https:\/\/bullcontainers.com\/index.php\/wp-json\/"},"settings":{"lazy_load_background_images":true},"popup":{"hasPopUps":true},"shareButtonsNetworks":{"facebook":{"title":"Facebook","has_counter":true},"twitter":{"title":"Twitter"},"linkedin":{"title":"LinkedIn","has_counter":true},"pinterest":{"title":"Pinterest","has_counter":true},"reddit":{"title":"Reddit","has_counter":true},"vk":{"title":"VK","has_counter":true},"odnoklassniki":{"title":"OK","has_counter":true},"tumblr":{"title":"Tumblr"},"digg":{"title":"Digg"},"skype":{"title":"Skype"},"stumbleupon":{"title":"StumbleUpon","has_counter":true},"mix":{"title":"Mix"},"telegram":{"title":"Telegram"},"pocket":{"title":"Pocket","has_counter":true},"xing":{"title":"XING","has_counter":true},"whatsapp":{"title":"WhatsApp"},"email":{"title":"Email"},"print":{"title":"Print"},"x-twitter":{"title":"X"},"threads":{"title":"Threads"}},"facebook_sdk":{"lang":"en_US","app_id":""},"lottie":{"defaultAnimationUrl":"https:\/\/bullcontainers.com\/wp-content\/plugins\/elementor-pro\/modules\/lottie\/assets\/animations\/default.json"}};
-//# sourceURL=elementor-pro-frontend-js-before
-/* ]]> */
-</script>
-<script type="text/javascript" src="wp-content/plugins/elementor-pro/assets/js/frontend.min_ver%3D3.28.2.js" id="elementor-pro-frontend-js"></script>
-<script type="text/javascript" src="wp-content/plugins/elementor-pro/assets/js/elements-handlers.min_ver%3D3.28.2.js" id="pro-elements-handlers-js"></script>
-<script id="wp-emoji-settings" type="application/json">
-{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://bullcontainers.com/wp-includes/js/wp-emoji-release.min.js?ver=6.9.4"}}
-</script>
-<script type="module">
-/* <![CDATA[ */
-/*! This file is auto-generated */
-const a=JSON.parse(document.getElementById("wp-emoji-settings").textContent),o=(window._wpemojiSettings=a,"wpEmojiSettingsSupports"),s=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const a=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===a[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,a){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!a(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,a){let r;const o=(r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),s=(o.textBaseline="top",o.font="600 32px Arial",{});return e.forEach(e=>{s[e]=t(o,e,n,a)}),s}function r(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}a.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(s),u.toString(),c.toString(),p.toString()].join(",")+"));",a=new Blob([e],{type:"text/javascript"});const r=new Worker(URL.createObjectURL(a),{name:"wpTestEmojiSupports"});return void(r.onmessage=e=>{i(n=e.data),r.terminate(),t(n)})}catch(e){}i(n=f(s,u,c,p))}t(n)}).then(e=>{for(const n in e)a.supports[n]=e[n],a.supports.everything=a.supports.everything&&a.supports[n],"flag"!==n&&(a.supports.everythingExceptFlag=a.supports.everythingExceptFlag&&a.supports[n]);var t;a.supports.everythingExceptFlag=a.supports.everythingExceptFlag&&!a.supports.flag,a.supports.everything||((t=a.source||{}).concatemoji?r(t.concatemoji):t.wpemoji&&t.twemoji&&(r(t.twemoji),r(t.wpemoji)))});
-//# sourceURL=https://bullcontainers.com/wp-includes/js/wp-emoji-loader.min.js
-/* ]]> */
-</script>
-<script defer="" src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;b671565a3f524a028da781cf96f922f6&quot;,&quot;r&quot;:1,&quot;server_timing&quot;:{&quot;name&quot;:{&quot;cfCacheStatus&quot;:true,&quot;cfEdge&quot;:true,&quot;cfExtPri&quot;:true,&quot;cfL4&quot;:true,&quot;cfOrigin&quot;:true,&quot;cfSpeedBrain&quot;:true},&quot;location_startswith&quot;:null}}" crossorigin="anonymous"></script>
-
-
-
-
-<script src="/static/site.js" defer=""></script>
-</body></html><!-- Cache served by breeze CACHE - Last modified: Mon, 27 Apr 2026 03:04:54 GMT -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bull Containers | Custom Container Offices and Modular Workspaces</title>
+    <meta
+      name="description"
+      content="Bull Containers designs, equips, and delivers custom container offices, portable workspaces, and branded modular environments built for speed, durability, and modern operations."
+    >
+    <link rel="icon" href="/wp-content/uploads/2024/08/cropped-BULL-CONTAINERS_Mesa-de-trabajo-1-copia-2-e1723484421362-32x32.png">
+    <link rel="apple-touch-icon" href="/wp-content/uploads/2024/08/cropped-BULL-CONTAINERS_Mesa-de-trabajo-1-copia-2-e1723484421362-180x180.png">
+    <link rel="stylesheet" href="/static/site.css">
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header">
+        <div class="container site-header__bar">
+          <a class="brand" href="/">
+            <img src="/wp-content/uploads/2024/08/BULL-CONTAINERS_Mesa-de-trabajo-1-copia-2-e1723484421362-521x500.png" alt="Bull Containers">
+            <span class="brand__text">
+              <span class="brand__eyebrow">Modular Spaces</span>
+              <span class="brand__name">Bull Containers</span>
+            </span>
+          </a>
+          <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-label="Open menu">Menu</button>
+          <nav class="site-nav" data-nav>
+            <div class="site-nav__links">
+              <a class="is-active" href="/">Home</a>
+              <a href="/about/">About</a>
+              <a href="/solutions/">Solutions</a>
+              <a href="/insights/">Insights</a>
+              <a href="/contact/">Contact</a>
+            </div>
+            <a class="button" href="/contact/">Request a quote</a>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="container">
+            <div class="hero__frame">
+              <div class="hero__slides" aria-hidden="true">
+                <div class="hero__slide is-active" data-hero-slide style="background-image:url('/wp-content/uploads/2023/07/1.jpg')"></div>
+                <div class="hero__slide" data-hero-slide style="background-image:url('/wp-content/uploads/2023/07/3.jpg')"></div>
+                <div class="hero__slide" data-hero-slide style="background-image:url('/wp-content/uploads/2023/07/2.jpg')"></div>
+              </div>
+              <div class="hero__overlay"></div>
+              <div class="hero__content">
+                <div>
+                  <span class="eyebrow">Fast delivery. Built to work.</span>
+                  <h1>Container spaces that look sharp and move fast.</h1>
+                  <p class="hero__lede">
+                    We turn steel containers into polished offices, showrooms, and operational units designed for speed,
+                    portability, and brand presence. From single units to multi-container rollouts, Bull Containers helps teams
+                    launch faster with spaces that feel ready on day one.
+                  </p>
+                  <div class="hero__actions">
+                    <a class="button" href="/contact/">Start your project</a>
+                    <a class="button button--ghost" href="/solutions/">Explore solutions</a>
+                  </div>
+                </div>
+                <div class="hero__panel">
+                  <article class="glass-card">
+                    <span class="story-card__eyebrow">What we build</span>
+                    <h3>Portable offices, branded units, and modular operational spaces.</h3>
+                    <p>Custom interiors, climate control, tech integration, logistics coordination, and on-site installation support.</p>
+                  </article>
+                  <article class="glass-card">
+                    <span class="story-card__eyebrow">3D preview</span>
+                    <h3>Walk the concept before fabrication.</h3>
+                    <p>Use the live 3D viewer to help teams align on layout, brand treatment, and user flow before production.</p>
+                    <div style="margin-top:16px">
+                      <a class="button button--ghost" href="https://bullchassis.com/3d/3dbullcontainer/index.htm" target="_blank" rel="noreferrer">Open 3D viewer</a>
+                    </div>
+                  </article>
+                </div>
+              </div>
+            </div>
+
+            <div class="metric-strip">
+              <article class="metric-card">
+                <span>Clients supported</span>
+                <strong>64</strong>
+              </article>
+              <article class="metric-card">
+                <span>Projects completed</span>
+                <strong>124</strong>
+              </article>
+              <article class="metric-card">
+                <span>Square feet delivered</span>
+                <strong>244K</strong>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section--tight">
+          <div class="marquee">
+            <div class="marquee__track">
+              <span>Portable Offices</span>
+              <span>Climate-Controlled Units</span>
+              <span>Modern Interiors</span>
+              <span>Fast Deployment</span>
+              <span>Branded Experiences</span>
+              <span>Portable Offices</span>
+              <span>Climate-Controlled Units</span>
+              <span>Modern Interiors</span>
+              <span>Fast Deployment</span>
+              <span>Branded Experiences</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="solutions">
+          <div class="container">
+            <div class="section-heading">
+              <div>
+                <span class="story-card__eyebrow kicker">Solutions</span>
+                <h2>Built for work, sales, and field operations.</h2>
+              </div>
+              <p class="section-copy">
+                The strongest projects combine speed, operational practicality, and a finished customer-facing look. Our solutions
+                are designed around exactly that balance.
+              </p>
+            </div>
+
+            <div class="feature-grid">
+              <article class="feature-card">
+                <h3>Container offices</h3>
+                <p>Administrative space that arrives faster than traditional construction and still feels refined inside.</p>
+                <ul class="feature-list">
+                  <li>Reception and workstations</li>
+                  <li>Meeting-ready interiors</li>
+                  <li>Climate control and lighting</li>
+                </ul>
+              </article>
+              <article class="feature-card">
+                <h3>Portable work units</h3>
+                <p>Move teams closer to the jobsite with modular spaces built for logistics, durability, and setup speed.</p>
+                <ul class="feature-list">
+                  <li>Fast transportability</li>
+                  <li>Operational resilience</li>
+                  <li>Minimal site disruption</li>
+                </ul>
+              </article>
+              <article class="feature-card">
+                <h3>Branded customer spaces</h3>
+                <p>Create a memorable physical touchpoint with containers tailored to product demos, showrooms, and activations.</p>
+                <ul class="feature-list">
+                  <li>Exterior branding packages</li>
+                  <li>Interior display planning</li>
+                  <li>Flexible layouts</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container">
+            <div class="story-layout">
+              <article class="story-card story-card--image">
+                <img src="/wp-content/uploads/2023/07/2-1.jpg" alt="Interior of a Bull Containers office">
+              </article>
+              <article class="story-card">
+                <span class="story-card__eyebrow kicker">Why Bull</span>
+                <h3>Design-driven spaces without the drag of traditional build cycles.</h3>
+                <p>
+                  Bull Containers transforms standard containers into workspaces that are durable, adaptable, and visually strong.
+                  The goal is simple: help operators, sales teams, and field organizations get a space that works fast and presents well.
+                </p>
+                <p style="margin-top:16px">
+                  Every project is shaped around business use first, then elevated with better interior planning, stronger detailing,
+                  and a more polished experience than what most portable solutions deliver.
+                </p>
+                <div style="margin-top:22px">
+                  <a class="button button--ghost" href="/about/">Read our approach</a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section--tight">
+          <div class="container">
+            <div class="section-heading">
+              <div>
+                <span class="story-card__eyebrow kicker">Process</span>
+                <h2>A clear path from brief to installed unit.</h2>
+              </div>
+              <p class="section-copy">
+                The current site already points to a strong workflow. We kept that clarity and translated it into a simpler, cleaner
+                structure for the new version.
+              </p>
+            </div>
+            <div class="process-grid">
+              <article class="process-card">
+                <h3>1. Scope</h3>
+                <p>We align on use case, footprint, required systems, finish level, and whether the unit is for worksite, sales, or public-facing use.</p>
+              </article>
+              <article class="process-card">
+                <h3>2. Quote</h3>
+                <p>We turn the concept into a clear commercial proposal with scope, timeline expectations, and operational assumptions.</p>
+              </article>
+              <article class="process-card">
+                <h3>3. Build</h3>
+                <p>Fabrication, fit-out, systems integration, and logistics are coordinated around speed without sacrificing presentation quality.</p>
+              </article>
+              <article class="process-card">
+                <h3>4. Support</h3>
+                <p>Once delivered, we stay close for refinements, adjustments, and follow-up needs as your operation grows.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container">
+            <div class="showcase-grid">
+              <article class="showcase-copy">
+                <span class="story-card__eyebrow kicker">Operational fit</span>
+                <h3>Portable, branded, and genuinely usable on day one.</h3>
+                <p>
+                  We focus on layouts that make sense in the real world: circulation, daylight, work surfaces, HVAC, storage, and a
+                  clean visual identity that reflects the business using the unit.
+                </p>
+                <div class="showcase-copy__stats">
+                  <div>
+                    <strong>Custom</strong>
+                    <span>Interior layouts and finish packages</span>
+                  </div>
+                  <div>
+                    <strong>Modern</strong>
+                    <span>Brand-ready design language</span>
+                  </div>
+                  <div>
+                    <strong>Portable</strong>
+                    <span>Designed for movement and redeployment</span>
+                  </div>
+                  <div>
+                    <strong>Efficient</strong>
+                    <span>Built around operational speed</span>
+                  </div>
+                </div>
+              </article>
+              <article class="showcase-media glass-card">
+                <img src="/wp-content/uploads/2023/07/truck.jpeg" alt="Bull Containers mobile workspace">
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container">
+            <div class="section-heading">
+              <div>
+                <span class="story-card__eyebrow kicker">Ecosystem</span>
+                <h2>Connected to a broader logistics and mobility network.</h2>
+              </div>
+              <p class="section-copy">
+                Bull Containers sits alongside businesses focused on chassis, leasing, GPS tracking, and commercial support,
+                which strengthens how projects can be executed end to end.
+              </p>
+            </div>
+
+            <div class="partner-grid">
+              <a class="partner-card" href="https://bullchassis.com/" target="_blank" rel="noreferrer">
+                <img src="/wp-content/uploads/2024/08/BULL-CHASSIS_Mesa-de-trabajo-1-copia-e1723484754885-1024x445.png" alt="Bull Chassis">
+              </a>
+              <a class="partner-card" href="https://alpha-tauro.com/" target="_blank" rel="noreferrer">
+                <img src="/wp-content/uploads/2024/08/ALPHA-TAURO_Mesa-de-trabajo-1-copia-e1723484881440-1024x546.png" alt="Alpha Tauro">
+              </a>
+              <a class="partner-card" href="https://bullleasing.com/" target="_blank" rel="noreferrer">
+                <img src="/wp-content/uploads/2024/08/BULL-LEASING_Mesa-de-trabajo-1-copia-1024x791.png" alt="Bull Leasing">
+              </a>
+              <a class="partner-card" href="https://bullgpstracking.com/" target="_blank" rel="noreferrer">
+                <img src="/wp-content/uploads/2024/08/BULL-GPS_Mesa-de-trabajo-1-copia-1024x791.png" alt="Bull GPS Tracking">
+              </a>
+              <a class="partner-card" href="https://www.lordinternationalgloves.com/" target="_blank" rel="noreferrer">
+                <img src="/wp-content/uploads/2024/01/LIG-e1705355268924.png" alt="Lord International Gloves">
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="insights">
+          <div class="container">
+            <div class="section-heading">
+              <div>
+                <span class="story-card__eyebrow kicker">Insights</span>
+                <h2>Useful reading around modern container workspaces.</h2>
+              </div>
+              <a class="button button--ghost" href="/insights/">See all articles</a>
+            </div>
+
+            <div class="article-grid">
+              <article class="article-card">
+                <div class="article-card__media">
+                  <img src="/wp-content/uploads/2023/07/2-1300x650.jpg" alt="Container office building article">
+                </div>
+                <div class="article-card__body">
+                  <span class="article-card__meta">July 21, 2023</span>
+                  <h3>Redefining the Workplace: The Rise of the Container Office Building</h3>
+                  <p>How modular thinking changes speed, flexibility, and the visual language of modern workspace delivery.</p>
+                  <a class="article-card__link" href="/index.php/2023/07/21/redefining-the-workplace-the-rise-of-the-container-office-building/">Read article</a>
+                </div>
+              </article>
+              <article class="article-card">
+                <div class="article-card__media">
+                  <img src="/wp-content/uploads/2023/07/3-1300x650.jpg" alt="Portable office container article">
+                </div>
+                <div class="article-card__body">
+                  <span class="article-card__meta">July 21, 2023</span>
+                  <h3>On-the-Move Efficiency: The Benefits of a Portable Office Container</h3>
+                  <p>Portable workspaces make more sense when logistics, ergonomics, and deployment time all matter at once.</p>
+                  <a class="article-card__link" href="/index.php/2023/07/21/on-the-move-efficiency-the-benefits-of-a-portable-office-container/">Read article</a>
+                </div>
+              </article>
+              <article class="article-card">
+                <div class="article-card__media">
+                  <img src="/wp-content/uploads/2023/07/standing-against-yellow-background-male-worker-is-on-the-location-with-containers-1300x650.jpg" alt="Shipping container office for sale article">
+                </div>
+                <div class="article-card__body">
+                  <span class="article-card__meta">July 21, 2023</span>
+                  <h3>Discover Your Dream Workspace: Shipping Container Office for Sale</h3>
+                  <p>What buyers should evaluate when balancing customization, durability, and long-term operational use.</p>
+                  <a class="article-card__link" href="/index.php/2023/07/21/discover-your-dream-workspace-shipping-container-office-for-sale/">Read article</a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container">
+            <div class="cta-panel">
+              <div>
+                <span class="story-card__eyebrow kicker">Next step</span>
+                <h2>Have a project in mind? Let's shape the right container solution.</h2>
+                <p class="section-copy">Start with your use case, footprint, and expected launch timeline. We'll take it from there.</p>
+              </div>
+              <a class="button" href="/contact/">Talk with Bull Containers</a>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="container footer__bar">
+          <div>
+            <div class="brand">
+              <img src="/wp-content/uploads/2024/08/BULL-CONTAINERS_Mesa-de-trabajo-1-copia-2-e1723484421362-521x500.png" alt="Bull Containers">
+              <span class="brand__text">
+                <span class="brand__eyebrow">Houston, Texas</span>
+                <span class="brand__name">Bull Containers</span>
+              </span>
+            </div>
+            <p style="margin:16px 0 0; max-width:32rem">Custom container offices and modular spaces designed for speed, portability, and a better client-facing finish.</p>
+          </div>
+          <div>
+            <div class="footer__links">
+              <a href="/about/">About</a>
+              <a href="/solutions/">Solutions</a>
+              <a href="/insights/">Insights</a>
+              <a href="/contact/">Contact</a>
+            </div>
+            <p style="margin:16px 0 0">Call <a href="tel:+18444249946">+1 844 424 9946</a> or write to <a href="mailto:sales@bullchassis.com">sales@bullchassis.com</a></p>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="/static/site.js" defer></script>
+  </body>
+</html>
