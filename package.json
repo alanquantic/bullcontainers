@@ -1,0 +1,19 @@
+{
+  "name": "bullcontainers",
+  "version": "1.0.0",
+  "description": "Static mirror and migration workspace for bullcontainers.com",
+  "type": "module",
+  "scripts": {
+    "mirror": "node scripts/mirror.mjs",
+    "dev": "serve site/bullcontainers.com --listen 4173",
+    "build": "node scripts/build.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "cheerio": "^1.2.0",
+    "serve": "^14.2.6",
+    "website-scraper": "^6.0.0"
+  }
+}
